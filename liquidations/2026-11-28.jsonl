@@ -57,3 +57,4 @@
 {"recv":1795873790282,"amount":"0.4401","price":"58712","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1795873790050","walletId":"0x185239D084096b8eF0C7D3B3eB2e974330666668"}
 {"recv":1795873791978,"amount":"13.821","price":"1627.7","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1795873791762","walletId":"0x37808D6A615c8b9fAeb9b49A94D5E147458A6ec5"}
 {"recv":1795875425699,"amount":"1075.9","price":"0.7197","remainAmount":"0","side":"Sell","symbol":"TRUMPUSDT","symbolId":"20012","ts":"1795875425527","walletId":"0x4fa7FA17aC30B2E090C813cAb9bC8F58B661eBcB"}
+{"recv":1795882066927,"amount":"816","price":"0.1335","remainAmount":"0","side":"Sell","symbol":"WIFUSDT","symbolId":"20025","ts":"1795882066742","walletId":"0xE58e4665caE8c3849CC7CD9774Fa1A025FaCf6ec"}
