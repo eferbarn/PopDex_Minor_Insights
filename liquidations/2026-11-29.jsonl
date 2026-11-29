@@ -184,3 +184,4 @@
 {"recv":1795987956721,"amount":"0.0016","price":"59207","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1795987956459","walletId":"0xDb5D79F776D1c9d4cE238B670Ad3191B806971BB"}
 {"recv":1795987958073,"amount":"1126","price":"0.1052","remainAmount":"0","side":"Sell","symbol":"ARBUSDT","symbolId":"20038","ts":"1795987957885","walletId":"0x6aBadB61f1B5e5058e4085EA5B9f0227a27fd3FD"}
 {"recv":1795988253261,"amount":"0.0091","price":"59079","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1795988253074","walletId":"0xbBc7cd836e57865Cc30695C5F6141FC8D281588A"}
+{"recv":1795988359173,"amount":"9740","price":"0.00887","remainAmount":"0","side":"Sell","symbol":"MONUSDT","symbolId":"20040","ts":"1795988359002","walletId":"0xaEBfbBa71CabfbFA1eAe56D64822af8A0eC50225"}
