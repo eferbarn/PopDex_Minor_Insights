@@ -185,3 +185,6 @@
 {"recv":1795987958073,"amount":"1126","price":"0.1052","remainAmount":"0","side":"Sell","symbol":"ARBUSDT","symbolId":"20038","ts":"1795987957885","walletId":"0x6aBadB61f1B5e5058e4085EA5B9f0227a27fd3FD"}
 {"recv":1795988253261,"amount":"0.0091","price":"59079","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1795988253074","walletId":"0xbBc7cd836e57865Cc30695C5F6141FC8D281588A"}
 {"recv":1795988359173,"amount":"9740","price":"0.00887","remainAmount":"0","side":"Sell","symbol":"MONUSDT","symbolId":"20040","ts":"1795988359002","walletId":"0xaEBfbBa71CabfbFA1eAe56D64822af8A0eC50225"}
+{"recv":1795990244789,"amount":"371.89","price":"62.942","remainAmount":"0","side":"Sell","symbol":"HYPEUSDT","symbolId":"20006","ts":"1795990244570","walletId":"0xEecC247100394014319cD8b29e803e29D5D53D02"}
+{"recv":1795990245803,"amount":"56.7","price":"6.237","remainAmount":"0","side":"Sell","symbol":"AVAXUSDT","symbolId":"20029","ts":"1795990245558","walletId":"0x75BEdf7Bf5C4CaF7285C456a9dbED29A350906Ea"}
+{"recv":1795990247607,"amount":"0.0238","price":"58964","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1795990247352","walletId":"0xA405D4e4022ba4a48584720F3a1DA344Dd55cf6E"}
