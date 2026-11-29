@@ -168,3 +168,4 @@
 {"recv":1795977983354,"amount":"156428","price":"0.0154","remainAmount":"0","side":"Sell","symbol":"WLFIUSDT","symbolId":"20043","ts":"1795977983191","walletId":"0xF0acA9618F1E293945F8786FADf36034950f7E7b"}
 {"recv":1795979710166,"amount":"0.188","price":"400","remainAmount":"0","side":"Sell","symbol":"XMRUSDT","symbolId":"20033","ts":"1795979709985","walletId":"0xe0028Cd3b916f0afB5E2d5f455c3DC108A8A330A"}
 {"recv":1795980321681,"amount":"1393","price":"0.01531","remainAmount":"0","side":"Sell","symbol":"WLFIUSDT","symbolId":"20043","ts":"1795980321514","walletId":"0xb165060826B54d7171Ead2dc3e91818D7577Bb98"}
+{"recv":1795982519392,"amount":"48.07","price":"42.926","remainAmount":"0","side":"Sell","symbol":"XAGUSDT","symbolId":"21004","ts":"1795982519211","walletId":"0xa91E492b00c00B6A05186e85754133d2790ea009"}
