@@ -72,3 +72,6 @@
 {"recv":1796043150218,"amount":"26599","price":"0.03498","remainAmount":"0","side":"Buy","symbol":"MARSCOINUSDT","symbolId":"20031","ts":"1796043150040","walletId":"0x3f6c214378a90a2Eb285e10621C3122bECdC20DE"}
 {"recv":1796045727110,"amount":"5069","price":"0.01248","remainAmount":"0","side":"Sell","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796045726931","walletId":"0x3CDa0Ce4C19466Eaf3E48F69985EAfeb9E5A5641"}
 {"recv":1796046006036,"amount":"1.89","price":"142.25","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1796046005866","walletId":"0xB18b06d95b7cea0ae5c1C7590E907DDaA61972b8"}
+{"recv":1796046390266,"amount":"3.495","price":"1639.3","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796046390107","walletId":"0xB1Df220BEdf720fF8b8954Dd9465F475bAAd82D5"}
+{"recv":1796046541977,"amount":"22","price":"0.6834","remainAmount":"0","side":"Sell","symbol":"TRUMPUSDT","symbolId":"20012","ts":"1796046541800","walletId":"0x4fa7FA17aC30B2E090C813cAb9bC8F58B661eBcB"}
+{"recv":1796046891538,"amount":"151","price":"0.1468","remainAmount":"0","side":"Sell","symbol":"KAITOUSDT","symbolId":"20021","ts":"1796046891363","walletId":"0x9094168f8F224811d67e1135dc11f3357c41ba55"}
