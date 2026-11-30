@@ -203,3 +203,14 @@
 {"s":"ETHUSDT","usd":64476.4,"block":"107184935","createdAt":"1796068669793","execId":"920711588950835412","price":"1624.5","side":"Sell","size":"39.69"}
 {"s":"ETHUSDT","usd":76361.29,"block":"107221377","createdAt":"1796072638407","execId":"921024623347237599","price":"1637.6","side":"Buy","size":"46.63"}
 {"s":"BTCUSDT","usd":62211.68,"block":"107230965","createdAt":"1796073681892","execId":"921106983640105832","price":"58646","side":"Buy","size":"1.0608"}
+{"s":"ETHUSDT","usd":45654.28,"block":"107260180","createdAt":"1796076853228","execId":"921357938579210745","price":"1654.8","side":"Sell","size":"27.589"}
+{"s":"BTCUSDT","usd":28911.75,"block":"107261777","createdAt":"1796077027135","execId":"921371656704754239","price":"59294","side":"Buy","size":"0.4876"}
+{"s":"BTCUSDT","usd":101392.74,"block":"107261777","createdAt":"1796077027135","execId":"921371656704754237","price":"59294","side":"Buy","size":"1.71"}
+{"s":"BTCUSDT","usd":95165.26,"block":"107261777","createdAt":"1796077027135","execId":"921371656704754235","price":"59293","side":"Buy","size":"1.605"}
+{"s":"BTCUSDT","usd":124224.76,"block":"107261777","createdAt":"1796077027135","execId":"921371656704754233","price":"59293","side":"Buy","size":"2.0951"}
+{"s":"ETHUSDT","usd":36699.66,"block":"107261777","createdAt":"1796077027135","execId":"921371656704754267","price":"1662.8","side":"Buy","size":"22.071"}
+{"s":"ETHUSDT","usd":33660.06,"block":"107261777","createdAt":"1796077027135","execId":"921371656704754265","price":"1662.8","side":"Buy","size":"20.243"}
+{"s":"ETHUSDT","usd":47748.96,"block":"107261777","createdAt":"1796077027135","execId":"921371656704754263","price":"1662.8","side":"Buy","size":"28.716"}
+{"s":"BTCUSDT","usd":86150.59,"block":"107261915","createdAt":"1796077042266","execId":"921372842115727807","price":"59447","side":"Buy","size":"1.4492"}
+{"s":"ETHUSDT","usd":97580.61,"block":"107261915","createdAt":"1796077042266","execId":"921372842115727815","price":"1669.9","side":"Buy","size":"58.435"}
+{"s":"ETHUSDT","usd":26627.46,"block":"107262245","createdAt":"1796077078299","execId":"921375676794142985","price":"1663.8","side":"Sell","size":"16.004"}
