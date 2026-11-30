@@ -9,3 +9,5 @@
 {"recv":1795999740021,"amount":"3665","price":"0.01347","remainAmount":"0","side":"Sell","symbol":"WLFIUSDT","symbolId":"20043","ts":"1795999739841","walletId":"0xAE89dfE1165F12EFB0d0a8599e5DCBF5F78eeE82"}
 {"recv":1796000191956,"amount":"592","price":"0.0515","remainAmount":"0","side":"Buy","symbol":"CASHCATUSDT","symbolId":"20030","ts":"1796000191786","walletId":"0xf1B39353493Cb31726Bd04874A79dB19C9438596"}
 {"recv":1796000219269,"amount":"230","price":"0.0519","remainAmount":"0","side":"Buy","symbol":"CASHCATUSDT","symbolId":"20030","ts":"1796000219090","walletId":"0xb165060826B54d7171Ead2dc3e91818D7577Bb98"}
+{"recv":1796000502293,"amount":"4.37","price":"40.25","remainAmount":"0","side":"Buy","symbol":"SOXLUSDT","symbolId":"21104","ts":"1796000502093","walletId":"0x480A5A406cae0ae29BCa6C8AdA3D40816e9c397D"}
+{"recv":1796000991514,"amount":"1.7","price":"780.77","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796000991345","walletId":"0x81B282d1842a850745b1c36c2461598E6A5A28B6"}
