@@ -23,3 +23,7 @@
 {"recv":1796005914993,"amount":"126.06","price":"71.848","remainAmount":"0","side":"Buy","symbol":"SOLUSDT","symbolId":"20002","ts":"1796005914797","walletId":"0x7813EC06A79821e5F2D71C6e86D39BFE1c66A8bB"}
 {"recv":1796005923316,"amount":"0.0101","price":"60465","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796005923127","walletId":"0x8f94E8088CAD5545D54C6823b9281529B2C9ABCD"}
 {"recv":1796005940020,"amount":"5.165","price":"1674.1","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1796005939841","walletId":"0xF66231eCa45398E4Adc4deA30BEe498a4F161f74"}
+{"recv":1796008528970,"amount":"12.977","price":"1683.6","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1796008528775","walletId":"0x319BE1d1e41DafDC505A7a21a8780020401ee2cc"}
+{"recv":1796008539773,"amount":"3.4","price":"67.795","remainAmount":"0","side":"Buy","symbol":"HYPEUSDT","symbolId":"20006","ts":"1796008539591","walletId":"0xa5893437eBCADf2Af091d612d0733C7fC33E8a85"}
+{"recv":1796008541405,"amount":"0.126","price":"930.39","remainAmount":"0","side":"Buy","symbol":"SKHYNIXUSDT","symbolId":"21115","ts":"1796008541221","walletId":"0x0679d9365Eb3cE32E71831959a343A967FFe0480"}
+{"recv":1796008542810,"amount":"0.0672","price":"60756","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796008542646","walletId":"0xE416607AdBBBEF7Cd668f2CB4289562eCa1DcB8b"}
