@@ -66,3 +66,4 @@
 {"recv":1796124029164,"amount":"1.02","price":"71.334","remainAmount":"0","side":"Buy","symbol":"HYPEUSDT","symbolId":"20006","ts":"1796124028976","walletId":"0xe3C8a029d9c67F68E30A9bD3DB09cC22Ec37Af46"}
 {"recv":1796125164502,"amount":"26.3","price":"0.8263","remainAmount":"0","side":"Buy","symbol":"TRUMPUSDT","symbolId":"20012","ts":"1796125164327","walletId":"0x563c095701Bc32D7AED18241fD8AA057B697153b"}
 {"recv":1796125570662,"amount":"2","price":"24.899","remainAmount":"0","side":"Sell","symbol":"VVVUSDT","symbolId":"20034","ts":"1796125570470","walletId":"0x850310157Ede8Fa73830b2396EeAE776C755a5F8"}
+{"recv":1796126011106,"amount":"24094","price":"0.01304","remainAmount":"0","side":"Sell","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796126010926","walletId":"0x718fB69d48E9cA80bdd3536f1B7540597de2d83f"}
