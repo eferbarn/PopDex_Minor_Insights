@@ -46,3 +46,4 @@
 {"recv":1796109510683,"amount":"207045","price":"0.002806","remainAmount":"0","side":"Sell","symbol":"PUMPUSDT","symbolId":"20027","ts":"1796109510511","walletId":"0x98C43e5e5883C26045f9DE8AEAb8008db43787AB"}
 {"recv":1796111943603,"amount":"0.62","price":"41.93","remainAmount":"0","side":"Buy","symbol":"SOXLUSDT","symbolId":"21104","ts":"1796111943411","walletId":"0xe7169b3AFE71aeB35eCc0A390407A190dCC0EDC9"}
 {"recv":1796112201617,"amount":"0.828","price":"1716.8","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1796112201411","walletId":"0x7da8827A487B3639a726e9FfefCa4779353d293C"}
+{"recv":1796113302254,"amount":"720","price":"0.0575","remainAmount":"0","side":"Sell","symbol":"CASHCATUSDT","symbolId":"20030","ts":"1796113302077","walletId":"0x16966df802bFd5298112f694aD56b9AB8FC10bC9"}
