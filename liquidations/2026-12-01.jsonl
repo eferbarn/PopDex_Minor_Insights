@@ -25,3 +25,5 @@
 {"recv":1796092191203,"amount":"447516","price":"0.01518","remainAmount":"370598","side":"Buy","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796092191025","walletId":"0x837c9a39f05401561B12F96b955b9a1E7920c203"}
 {"recv":1796092252970,"amount":"340996","price":"0.01536","remainAmount":"29602","side":"Buy","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796092252796","walletId":"0x837c9a39f05401561B12F96b955b9a1E7920c203"}
 {"recv":1796092256012,"amount":"30487","price":"0.01562","remainAmount":"0","side":"Buy","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796092255830","walletId":"0x54d6AA538A56a97B2c2ECDB4bC39C8A75cF12860"}
+{"recv":1796092594359,"amount":"0.182","price":"1701.6","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1796092594173","walletId":"0x8e763C14aCFa0ccF00dCF8144A58515bD5779845"}
+{"recv":1796092781880,"amount":"4","price":"3.286","remainAmount":"0","side":"Buy","symbol":"NEARUSDT","symbolId":"20020","ts":"1796092781690","walletId":"0x3984A029bf8fdfDaa444f7a2f49c53dEd0Edb334"}
