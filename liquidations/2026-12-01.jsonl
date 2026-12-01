@@ -27,3 +27,10 @@
 {"recv":1796092256012,"amount":"30487","price":"0.01562","remainAmount":"0","side":"Buy","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796092255830","walletId":"0x54d6AA538A56a97B2c2ECDB4bC39C8A75cF12860"}
 {"recv":1796092594359,"amount":"0.182","price":"1701.6","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1796092594173","walletId":"0x8e763C14aCFa0ccF00dCF8144A58515bD5779845"}
 {"recv":1796092781880,"amount":"4","price":"3.286","remainAmount":"0","side":"Buy","symbol":"NEARUSDT","symbolId":"20020","ts":"1796092781690","walletId":"0x3984A029bf8fdfDaa444f7a2f49c53dEd0Edb334"}
+{"recv":1796093405387,"amount":"26.23","price":"866.51","remainAmount":"22.87","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796093405208","walletId":"0x0671fb6286736Ac9a02eA002BAF34ab1faF168a4"}
+{"recv":1796093406963,"amount":"0.1","price":"865.49","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796093406745","walletId":"0x81B282d1842a850745b1c36c2461598E6A5A28B6"}
+{"recv":1796093409034,"amount":"55141.2","price":"0.8354","remainAmount":"0","side":"Buy","symbol":"TRUMPUSDT","symbolId":"20012","ts":"1796093408849","walletId":"0x776D98f07402C4d81B64C21f53BAc577a1a69698"}
+{"recv":1796093420651,"amount":"0.0241","price":"60640","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796093420454","walletId":"0x8056aE9795b4eeD7aAfEB5f64f35c068f0f4A140"}
+{"recv":1796093470019,"amount":"0.889","price":"1704","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1796093469839","walletId":"0xB241fa8661c78d577caef6eB85EbCfBA3551d69C"}
+{"recv":1796093479470,"amount":"22.87","price":"874.98","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796093479262","walletId":"0x0671fb6286736Ac9a02eA002BAF34ab1faF168a4"}
+{"recv":1796093479470,"amount":"0.13","price":"875.6","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796093479262","walletId":"0x91631f2248b54d1003825289B33Fa67Ec0876184"}
