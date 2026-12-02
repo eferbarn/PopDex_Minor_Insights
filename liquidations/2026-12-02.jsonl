@@ -8,3 +8,4 @@
 {"recv":1796178426598,"amount":"3741","price":"0.01418","remainAmount":"0","side":"Sell","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796178426424","walletId":"0x352e7fD223b339833Cc4807b1d5056a440153F15"}
 {"recv":1796180165327,"amount":"1.81","price":"149.51","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1796180165151","walletId":"0x3067673381b2809f12A272E76583a8f49bF97c20"}
 {"recv":1796180986728,"amount":"5.02","price":"149.15","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1796180986565","walletId":"0x67699BD290245a90c424621420dD43b262aEA8fC"}
+{"recv":1796182330696,"amount":"0.02","price":"783.95","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1796182330515","walletId":"0xCE59898c267Af73e69c38d25f899B79Ca37CDC6F"}
