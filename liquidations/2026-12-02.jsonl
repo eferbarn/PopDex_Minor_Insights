@@ -1,1 +1,4 @@
 {"recv":1796172796426,"amount":"1242.7","price":"0.8648","remainAmount":"0","side":"Buy","symbol":"TRUMPUSDT","symbolId":"20012","ts":"1796172796246","walletId":"0xb165060826B54d7171Ead2dc3e91818D7577Bb98"}
+{"recv":1796173399939,"amount":"0.05","price":"3482.9","remainAmount":"0","side":"Sell","symbol":"XAUUSDT","symbolId":"21003","ts":"1796173399759","walletId":"0x4f376868bD4FCDfCFC22d7752d5ccD6F6BFa9d8C"}
+{"recv":1796173399939,"amount":"2","price":"41.495","remainAmount":"0","side":"Sell","symbol":"XAGUSDT","symbolId":"21004","ts":"1796173399759","walletId":"0x4f376868bD4FCDfCFC22d7752d5ccD6F6BFa9d8C"}
+{"recv":1796173431996,"amount":"0.423","price":"3479.4","remainAmount":"0","side":"Sell","symbol":"XAUUSDT","symbolId":"21003","ts":"1796173431802","walletId":"0xc096417E277b018C41eA71DBcB75cE3DDE6Ee93e"}
