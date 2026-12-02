@@ -83,3 +83,4 @@
 {"recv":1796233176045,"amount":"1.25","price":"44.8","remainAmount":"0","side":"Buy","symbol":"SOXLUSDT","symbolId":"21104","ts":"1796233175866","walletId":"0xe7169b3AFE71aeB35eCc0A390407A190dCC0EDC9"}
 {"recv":1796234163799,"amount":"0.56","price":"113.06","remainAmount":"0","side":"Buy","symbol":"ANTUSDT","symbolId":"21147","ts":"1796234163612","walletId":"0x1b5BDab1f1ABaEe004Ba5CA0c96f46ec63f89C2C"}
 {"recv":1796234196101,"amount":"53.83","price":"45.31","remainAmount":"0","side":"Buy","symbol":"SOXLUSDT","symbolId":"21104","ts":"1796234195884","walletId":"0x8C88B70223442E9ac305da07BFD162b5bdE2bdAf"}
+{"recv":1796235087248,"amount":"1832","price":"0.04384","remainAmount":"0","side":"Buy","symbol":"MARSCOINUSDT","symbolId":"20031","ts":"1796235087069","walletId":"0x3Dc42b8bDD48df0BAFe7BbdC212112118f927c6d"}
