@@ -112,3 +112,4 @@
 {"recv":1796247927826,"amount":"0.0134","price":"58759","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796247927617","walletId":"0x98c7E6C381931B9e20d42A1b2F2D5616cF217C0C"}
 {"recv":1796247928036,"amount":"0.282","price":"1643.2","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796247927843","walletId":"0x9816Ac235C435b51C5c4dE77913418ef7f51BDb2"}
 {"recv":1796248483371,"amount":"20273","price":"0.05087","remainAmount":"0","side":"Buy","symbol":"MARSCOINUSDT","symbolId":"20031","ts":"1796248483197","walletId":"0x08B4C8C5b93E8eCe5E648e8D4954A9eb35351289"}
+{"recv":1796251836309,"amount":"382","price":"0.04524","remainAmount":"0","side":"Sell","symbol":"MARSCOINUSDT","symbolId":"20031","ts":"1796251836127","walletId":"0xa9b2C7a9597D4Da7CBAC364b461f56BD283e9eCC"}
