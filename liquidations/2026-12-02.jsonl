@@ -4,3 +4,5 @@
 {"recv":1796173431996,"amount":"0.423","price":"3479.4","remainAmount":"0","side":"Sell","symbol":"XAUUSDT","symbolId":"21003","ts":"1796173431802","walletId":"0xc096417E277b018C41eA71DBcB75cE3DDE6Ee93e"}
 {"recv":1796173893215,"amount":"2.96","price":"801.8","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1796173893039","walletId":"0xE158221f002aAb128E72590cC03A00b747016C23"}
 {"recv":1796177078259,"amount":"821","price":"0.01567","remainAmount":"0","side":"Buy","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796177078089","walletId":"0x16bA43485d26c4f98352a011c5541f100b61cb7A"}
+{"recv":1796178395492,"amount":"3308.3","price":"0.7876","remainAmount":"0","side":"Sell","symbol":"TRUMPUSDT","symbolId":"20012","ts":"1796178395317","walletId":"0x3f6c214378a90a2Eb285e10621C3122bECdC20DE"}
+{"recv":1796178426598,"amount":"3741","price":"0.01418","remainAmount":"0","side":"Sell","symbol":"WLFIUSDT","symbolId":"20043","ts":"1796178426424","walletId":"0x352e7fD223b339833Cc4807b1d5056a440153F15"}
