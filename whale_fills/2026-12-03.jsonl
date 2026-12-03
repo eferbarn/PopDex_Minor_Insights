@@ -624,3 +624,13 @@
 {"s":"ETHUSDT","usd":72594.48,"block":"109435943","createdAt":"1796313730396","execId":"940047600436904471","price":"1621.1","side":"Buy","size":"44.781"}
 {"s":"BTCUSDT","usd":31176.44,"block":"109436347","createdAt":"1796313774792","execId":"940051070770479417","price":"54782","side":"Sell","size":"0.5691"}
 {"s":"ETHUSDT","usd":61287.27,"block":"109436794","createdAt":"1796313823929","execId":"940054910471242015","price":"1622","side":"Sell","size":"37.785"}
+{"s":"BTCUSDT","usd":30066.57,"block":"109438277","createdAt":"1796313986516","execId":"940067649344242199","price":"54856","side":"Sell","size":"0.5481"}
+{"s":"SOLUSDT","usd":56089.24,"block":"109439895","createdAt":"1796314163594","execId":"940081547858412096","price":"68.389","side":"Sell","size":"820.15"}
+{"s":"SOLUSDT","usd":30098.59,"block":"109440136","createdAt":"1796314189890","execId":"940083618032648432","price":"68.451","side":"Buy","size":"439.71"}
+{"s":"ETHUSDT","usd":30736.3,"block":"109441388","createdAt":"1796314327072","execId":"940094372630757757","price":"1612.1","side":"Sell","size":"19.066"}
+{"s":"ETHUSDT","usd":31493.99,"block":"109441388","createdAt":"1796314327072","execId":"940094372630757755","price":"1612.1","side":"Sell","size":"19.536"}
+{"s":"ETHUSDT","usd":39466.66,"block":"109441388","createdAt":"1796314327072","execId":"940094372630757745","price":"1612.2","side":"Sell","size":"24.48"}
+{"s":"ETHUSDT","usd":38141.84,"block":"109441461","createdAt":"1796314335123","execId":"940094999695982934","price":"1609.7","side":"Sell","size":"23.695"}
+{"s":"ETHUSDT","usd":26935.17,"block":"109441461","createdAt":"1796314335123","execId":"940094999695982932","price":"1609.8","side":"Sell","size":"16.732"}
+{"s":"ETHUSDT","usd":30374.31,"block":"109441591","createdAt":"1796314349295","execId":"940096116387479863","price":"1610.6","side":"Sell","size":"18.859"}
+{"s":"ETHUSDT","usd":32936.77,"block":"109441591","createdAt":"1796314349295","execId":"940096116387479861","price":"1610.6","side":"Sell","size":"20.45"}
