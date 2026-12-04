@@ -64,3 +64,4 @@
 {"recv":1796363793755,"amount":"690.13","price":"61.402","remainAmount":"0","side":"Sell","symbol":"HYPEUSDT","symbolId":"20006","ts":"1796363793542","walletId":"0xF11195b44E6d8d6Fffe6986B607Fed6E7bf0Bdd2"}
 {"recv":1796363835256,"amount":"0.003","price":"3548.6","remainAmount":"0","side":"Sell","symbol":"XAUUSDT","symbolId":"21003","ts":"1796363835051","walletId":"0x76850699264aCc6dbD316db04595FA184F3b0481"}
 {"recv":1796364654706,"amount":"2565","price":"0.03059","remainAmount":"0","side":"Sell","symbol":"STRKUSDT","symbolId":"20036","ts":"1796364654534","walletId":"0x3f192470ED41c539d18aAf7022264A7406670cAD"}
+{"recv":1796364931218,"amount":"0.86","price":"919.75","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796364931030","walletId":"0x073db10E3C7c6De1604FA0a7074218D130f5a908"}
