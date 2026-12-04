@@ -76,3 +76,14 @@
 {"s":"BTCUSDT","usd":58758.54,"block":"109966476","createdAt":"1796371539062","execId":"944604844205801769","price":"50619","side":"Sell","size":"1.1608"}
 {"s":"BTCUSDT","usd":46859.16,"block":"109967431","createdAt":"1796371643154","execId":"944613047593337096","price":"50582","side":"Sell","size":"0.9264"}
 {"s":"BTCUSDT","usd":38790.09,"block":"109969826","createdAt":"1796371904207","execId":"944633620486685693","price":"50706","side":"Sell","size":"0.765"}
+{"s":"BTCUSDT","usd":62266.43,"block":"109972751","createdAt":"1796372222591","execId":"944658746045367046","price":"50410","side":"Sell","size":"1.2352"}
+{"s":"BTCUSDT","usd":31102.46,"block":"109975607","createdAt":"1796372533404","execId":"944683278898562139","price":"50491","side":"Sell","size":"0.616"}
+{"s":"BTCUSDT","usd":94122.0,"block":"109975857","createdAt":"1796372560699","execId":"944685426382209369","price":"50400","side":"Buy","size":"1.8675"}
+{"s":"BTCUSDT","usd":43627.26,"block":"109975948","createdAt":"1796372570618","execId":"944686208066257159","price":"50407","side":"Buy","size":"0.8655"}
+{"s":"BTCUSDT","usd":29921.56,"block":"109976227","createdAt":"1796372601012","execId":"944688604658008345","price":"50263","side":"Buy","size":"0.5953"}
+{"s":"BTCUSDT","usd":77656.33,"block":"109976227","createdAt":"1796372601012","execId":"944688604658008343","price":"50263","side":"Buy","size":"1.545"}
+{"s":"BTCUSDT","usd":66318.12,"block":"109976377","createdAt":"1796372617340","execId":"944689893148197116","price":"50241","side":"Buy","size":"1.32"}
+{"s":"BTCUSDT","usd":75559.5,"block":"109976830","createdAt":"1796372666679","execId":"944693784388567611","price":"50373","side":"Buy","size":"1.5"}
+{"s":"BTCUSDT","usd":37019.64,"block":"109976884","createdAt":"1796372672577","execId":"944694248245035329","price":"50360","side":"Buy","size":"0.7351"}
+{"s":"BTCUSDT","usd":41612.44,"block":"109977928","createdAt":"1796372786315","execId":"944703216136749657","price":"50202","side":"Buy","size":"0.8289"}
+{"s":"BTCUSDT","usd":50051.39,"block":"109977928","createdAt":"1796372786315","execId":"944703216136749647","price":"50202","side":"Buy","size":"0.997"}
