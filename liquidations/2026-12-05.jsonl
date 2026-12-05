@@ -56,3 +56,10 @@
 {"recv":1796435759915,"amount":"5.22","price":"54.619","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1796435759707","walletId":"0x3CDa0Ce4C19466Eaf3E48F69985EAfeb9E5A5641"}
 {"recv":1796436272948,"amount":"9.305","price":"1376.3","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1796436272763","walletId":"0x32899Baafe38FdD0a5f9aA3273529870dDB77EcE"}
 {"recv":1796436350643,"amount":"0.0067","price":"43816","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796436350457","walletId":"0xa19974eC6D1e771958419De3C351445b5f261fb8"}
+{"recv":1796436412858,"amount":"0.13","price":"831.88","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796436412660","walletId":"0x073db10E3C7c6De1604FA0a7074218D130f5a908"}
+{"recv":1796436651759,"amount":"0.0046","price":"44303","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796436651579","walletId":"0xB3bcC1afa8F77c00A53D2E21a8e6Bf5300D1A89B"}
+{"recv":1796436651759,"amount":"0.0017","price":"44294","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796436651579","walletId":"0xcA4e5A2414a69eC814B9F1ce3D10DcAEDf043607"}
+{"recv":1796436657982,"amount":"13.88","price":"848.51","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796436657772","walletId":"0xeafA90a7ce389916b0520df25Dacec06fc785E7b"}
+{"recv":1796436670151,"amount":"0.0818","price":"44574","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796436669815","walletId":"0x3917FCc89A28CdF8E548D85172e8Dc1523BCC855"}
+{"recv":1796436733848,"amount":"0.0026","price":"44981","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796436733670","walletId":"0xf568Dc8dc4130244cb59ea2d7b4D07F657b53c97"}
+{"recv":1796436942310,"amount":"0.0023","price":"45140","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796436942087","walletId":"0x2C1f0bD2472D0AF627A065Ba3ccB45D59160c801"}
