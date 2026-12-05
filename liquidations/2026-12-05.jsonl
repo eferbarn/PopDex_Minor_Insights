@@ -536,3 +536,4 @@
 {"recv":1796498385694,"amount":"1.519","price":"1314.9","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796498385496","walletId":"0xA9275e5303A03Bf3260Bfa05626f1E90da50CaB2"}
 {"recv":1796498675049,"amount":"0.558","price":"1310.1","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796498674872","walletId":"0x91415b8c3330FD47BF68abd0256103B64fDF23C9"}
 {"recv":1796499680415,"amount":"0.338","price":"1302.9","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796499680228","walletId":"0xA9275e5303A03Bf3260Bfa05626f1E90da50CaB2"}
+{"recv":1796500247112,"amount":"58762","price":"0.002899","remainAmount":"0","side":"Sell","symbol":"kPEPEUSDT","symbolId":"20007","ts":"1796500246909","walletId":"0x0FE3fe10A45dDDA3f7583f7eD47b231544c421b5"}
