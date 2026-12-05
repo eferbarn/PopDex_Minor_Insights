@@ -550,3 +550,5 @@
 {"recv":1796506344755,"amount":"0.1566","price":"43972","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796506344567","walletId":"0xD0df2AE68C65a91Ea180381058DBf4Dac46dE01b"}
 {"recv":1796508437771,"amount":"1075.56","price":"57.83","remainAmount":"0","side":"Buy","symbol":"SOLUSDT","symbolId":"20002","ts":"1796508437591","walletId":"0xaB82CaA58C556043CF621bE072B4C42B92bA33E3"}
 {"recv":1796508849288,"amount":"8068","price":"0.05647","remainAmount":"0","side":"Buy","symbol":"STRKUSDT","symbolId":"20036","ts":"1796508849123","walletId":"0xc2541407CfA338ef56a73E02fc7a0a2ee149790b"}
+{"recv":1796509103288,"amount":"2610","price":"0.05778","remainAmount":"0","side":"Buy","symbol":"STRKUSDT","symbolId":"20036","ts":"1796509103101","walletId":"0xFA750DBaFa70d4854320B4406F67065800C3136B"}
+{"recv":1796509103288,"amount":"509","price":"0.05774","remainAmount":"0","side":"Buy","symbol":"STRKUSDT","symbolId":"20036","ts":"1796509103101","walletId":"0x1E9184046Caa93ea83CE751e03f070d278fe7EbD"}
