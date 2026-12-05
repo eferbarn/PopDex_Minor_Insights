@@ -26,3 +26,5 @@
 {"recv":1796431380747,"amount":"0.0075","price":"44340","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796431380535","walletId":"0xa592571b5B62e4F75fd13f7E76BE4a55BEbBdC8B"}
 {"recv":1796431380840,"amount":"1413","price":"2.757","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1796431380649","walletId":"0x5C37afa69A7E7890b9c05cf2C159FB90f2205F8e"}
 {"recv":1796431446075,"amount":"0.0026","price":"44279","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796431445881","walletId":"0xAD389D5EC4f7d7BFE1Ec9Bc6595820D835dE4707"}
+{"recv":1796432082004,"amount":"4.7","price":"5.272","remainAmount":"0","side":"Sell","symbol":"AVAXUSDT","symbolId":"20029","ts":"1796432081752","walletId":"0x352e7fD223b339833Cc4807b1d5056a440153F15"}
+{"recv":1796432120998,"amount":"3.148","price":"1392.8","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796432120801","walletId":"0xD494259dE639Ab00Ad784ECc8F5c3A7f4EE10a28"}
