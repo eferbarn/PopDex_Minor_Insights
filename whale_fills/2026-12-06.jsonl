@@ -291,3 +291,8 @@
 {"s":"ZECUSDT","usd":27205.94,"block":"111675748","createdAt":"1796557554445","execId":"959287378885738569","price":"816.75","side":"Sell","size":"33.31"}
 {"s":"STRKUSDT","usd":35262.33,"block":"111678781","createdAt":"1796557882914","execId":"959313432157356103","price":"0.06326","side":"Sell","size":"557419"}
 {"s":"STRKUSDT","usd":28057.65,"block":"111679569","createdAt":"1796557968247","execId":"959320201025814630","price":"0.06456","side":"Buy","size":"434598"}
+{"s":"STRKUSDT","usd":34007.08,"block":"111683338","createdAt":"1796558376408","execId":"959352576489291952","price":"0.06728","side":"Sell","size":"505456"}
+{"s":"STRKUSDT","usd":38456.64,"block":"111683338","createdAt":"1796558376408","execId":"959352576489291950","price":"0.06728","side":"Sell","size":"571591"}
+{"s":"XAUUSDT","usd":25076.21,"block":"111683700","createdAt":"1796558415723","execId":"959355686045614125","price":"3797.7","side":"Buy","size":"6.603"}
+{"s":"XAUUSDT","usd":28591.38,"block":"111683778","createdAt":"1796558424172","execId":"959356356060512344","price":"3797.5","side":"Sell","size":"7.529"}
+{"s":"STRKUSDT","usd":27943.72,"block":"111684394","createdAt":"1796558490989","execId":"959361647460221035","price":"0.06813","side":"Sell","size":"410153"}
