@@ -143,3 +143,6 @@
 {"recv":1796650701750,"amount":"2.431","price":"1449.7","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796650701529","walletId":"0x03FD6402202cEF11A134BB00Dd476A020a4eaDd6"}
 {"recv":1796651931538,"amount":"53136.7","price":"0.7743","remainAmount":"62579.8","side":"Sell","symbol":"XRPUSDT","symbolId":"20003","ts":"1796651931372","walletId":"0xc31Bbda5DE47876382b998E5d2b5a662D12a5b42"}
 {"recv":1796651957532,"amount":"2979.8","price":"0.7746","remainAmount":"0","side":"Sell","symbol":"XRPUSDT","symbolId":"20003","ts":"1796651957360","walletId":"0x5A6Cf5188D9BBa97D6eF48ff34b3a7a95A837f4F"}
+{"recv":1796653593576,"amount":"7000","price":"0.04973","remainAmount":"0","side":"Sell","symbol":"STRKUSDT","symbolId":"20036","ts":"1796653593410","walletId":"0xB73412505284fc4CA8fDfAE4a5D99e3fB18f84E7"}
+{"recv":1796653661983,"amount":"14.13","price":"126.1","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1796653661795","walletId":"0x48016BfEB230cE646ABF3ca17aA1698896Ebb299"}
+{"recv":1796653683117,"amount":"0.65","price":"125.51","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1796653682942","walletId":"0xE11c82ABD1B6a2f618e2cD3BA31456FE1de4B457"}
