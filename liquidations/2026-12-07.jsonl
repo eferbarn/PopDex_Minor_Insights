@@ -5,3 +5,10 @@
 {"recv":1796604983332,"amount":"0.0009","price":"46001","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796604983138","walletId":"0xf9bc1B3db81485588BF593e8630f2914Bc444fcf"}
 {"recv":1796605168565,"amount":"0.0623","price":"45931","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796605168381","walletId":"0xf8Ba09D0Fb015A3429a1069c4e5792a74957C063"}
 {"recv":1796605287024,"amount":"76","price":"1.96","remainAmount":"0","side":"Sell","symbol":"LITUSDT","symbolId":"20032","ts":"1796605286841","walletId":"0xB57A418e100B5DdB5D520e7DC79b95bDaEeC4abC"}
+{"recv":1796605384907,"amount":"0.78","price":"132.77","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1796605384699","walletId":"0x25282cD4FD8FE73c1a3cb38b08BC496a16a42C6a"}
+{"recv":1796605385219,"amount":"4","price":"35.68","remainAmount":"0","side":"Sell","symbol":"SOXLUSDT","symbolId":"21104","ts":"1796605385031","walletId":"0xF3B09dcE1Bd6203Fe43f4d23722378B5E6196C30"}
+{"recv":1796605451991,"amount":"609.4","price":"0.7574","remainAmount":"0","side":"Sell","symbol":"XRPUSDT","symbolId":"20003","ts":"1796605451806","walletId":"0x8dA47eA3702BD215b4EF2C1a1DFe64Daf5a43686"}
+{"recv":1796605510079,"amount":"10.963","price":"1413.8","remainAmount":"69.116","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796605509901","walletId":"0xc31Bbda5DE47876382b998E5d2b5a662D12a5b42"}
+{"recv":1796605510079,"amount":"69.116","price":"1413.3","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796605509901","walletId":"0xc31Bbda5DE47876382b998E5d2b5a662D12a5b42"}
+{"recv":1796605516338,"amount":"90","price":"60.082","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1796605516148","walletId":"0x90d7cFe75f52FFA02d174fDf09B07Ff0700fF136"}
+{"recv":1796605581155,"amount":"237.49","price":"34.85","remainAmount":"0","side":"Sell","symbol":"SOXLUSDT","symbolId":"21104","ts":"1796605580965","walletId":"0x8C88B70223442E9ac305da07BFD162b5bdE2bdAf"}
