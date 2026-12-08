@@ -38,3 +38,4 @@
 {"recv":1796719688721,"amount":"0.0017","price":"47901","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796719688497","walletId":"0x486c3B81D40bfbb90bA03452D62553d1BfC75644"}
 {"recv":1796719688721,"amount":"0.8972","price":"47934","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796719688497","walletId":"0xbb7f9d766B079dBe4A5699Bfd0fA6A689410920D"}
 {"recv":1796720341056,"amount":"135","price":"0.1191","remainAmount":"0","side":"Sell","symbol":"KAITOUSDT","symbolId":"20021","ts":"1796720340834","walletId":"0xBc5C893DeB0c67DD7cADa472918b6888306eb688"}
+{"recv":1796721867636,"amount":"0.001","price":"48165","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796721867438","walletId":"0xCf5Bf070a82C47FA8304b3968Ea68fAA151dC405"}
