@@ -381,3 +381,5 @@
 {"s":"NVDAUSDT","usd":25419.42,"block":"114254532","createdAt":"1796837730025","execId":"981438964772634764","price":"132.6","side":"Buy","size":"191.7"}
 {"s":"BTCUSDT","usd":29991.34,"block":"114255048","createdAt":"1796837786044","execId":"981443397178884444","price":"50533","side":"Buy","size":"0.5935"}
 {"s":"BTCUSDT","usd":25134.62,"block":"114255048","createdAt":"1796837786044","execId":"981443397178884432","price":"50532","side":"Buy","size":"0.4974"}
+{"s":"ETHUSDT","usd":38442.99,"block":"114260658","createdAt":"1796838394283","execId":"981491586711945738","price":"1500.8","side":"Sell","size":"25.615"}
+{"s":"BTCUSDT","usd":95559.52,"block":"114263298","createdAt":"1796838680479","execId":"981514264139268288","price":"50727","side":"Sell","size":"1.8838"}
