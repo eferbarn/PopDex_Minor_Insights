@@ -20,3 +20,4 @@
 {"recv":1796789169910,"amount":"0.1","price":"763.62","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1796789169733","walletId":"0x7d797744D363FaEf91045bc153fd35c25644e5bC"}
 {"recv":1796789197523,"amount":"192","price":"0.1045","remainAmount":"0","side":"Sell","symbol":"ENAUSDT","symbolId":"20017","ts":"1796789197329","walletId":"0xb165060826B54d7171Ead2dc3e91818D7577Bb98"}
 {"recv":1796792200416,"amount":"738","price":"0.04361","remainAmount":"0","side":"Sell","symbol":"STRKUSDT","symbolId":"20036","ts":"1796792200236","walletId":"0x6e12ca9Fbb14FFe6457C7f03A7Abad6dF41419B4"}
+{"recv":1796793750408,"amount":"19","price":"2.796","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1796793750230","walletId":"0xB9c5637978a6BdA18b17d61cf0616670f17f7a50"}
