@@ -9,3 +9,10 @@
 {"recv":1796867090233,"amount":"0.3","price":"1473.8","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796867090051","walletId":"0xC27f6e6112701780da0510dd4527a4B265D9E4dA"}
 {"recv":1796867165023,"amount":"0.025","price":"48780","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796867164816","walletId":"0x758652cB4676242196Cc55Aea12a76A9387A63bd"}
 {"recv":1796867169619,"amount":"0.0047","price":"48761","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796867169419","walletId":"0x9b2074a0a3a6A81BBDd2257248D3d9c4126A8Ab4"}
+{"recv":1796867243391,"amount":"4.92","price":"60.223","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1796867239532","walletId":"0xf82df6b459bCD6044FA3D36F7e5f9Feee77353Ed"}
+{"recv":1796867243393,"amount":"0.0096","price":"48692","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796867240858","walletId":"0x8F3Cd2a81F4E0E75638F26c98C6453b6C03f5d6A"}
+{"recv":1796867257466,"amount":"4","price":"2.736","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1796867257278","walletId":"0x76850699264aCc6dbD316db04595FA184F3b0481"}
+{"recv":1796867257814,"amount":"0.0257","price":"48670","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796867257609","walletId":"0x7edeE77E9a936b26d57f3Faf40A2452287114A07"}
+{"recv":1796867272570,"amount":"4.64","price":"1463.5","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796867272394","walletId":"0xcb0C59852bb39d2D2F3b46d36C154082d9F814B5"}
+{"recv":1796867373353,"amount":"0.0023","price":"48540","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796867373169","walletId":"0xAAa0E103c4BB8f56185687371a10662420CB455c"}
+{"recv":1796867385047,"amount":"127","price":"2.725","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1796867384853","walletId":"0x4D21b29041452347f2ED8b7C438238A99DeC4279"}
