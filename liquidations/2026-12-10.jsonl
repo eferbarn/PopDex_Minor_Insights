@@ -159,3 +159,4 @@
 {"recv":1796936260743,"amount":"91379","price":"0.04703","remainAmount":"0","side":"Sell","symbol":"DOGEUSDT","symbolId":"20004","ts":"1796936260522","walletId":"0xaf10bbeebCC046aE61c4f2572504540703c00cE3"}
 {"recv":1796937644367,"amount":"0.0082","price":"47021","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796937644142","walletId":"0xeb4B27E8164311A66bB23b6Aa1FC5D7c00534C87"}
 {"recv":1796939502122,"amount":"6","price":"2.601","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1796939501933","walletId":"0xab0F44b600b032aCb9bb8eEFE90d58a1b983ebB3"}
+{"recv":1796940373219,"amount":"379925","price":"0.041","remainAmount":"0","side":"Sell","symbol":"STRKUSDT","symbolId":"20036","ts":"1796940373048","walletId":"0xCdC565841e626ee293073C5D7244b20de0b01907"}
