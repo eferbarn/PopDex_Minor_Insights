@@ -155,3 +155,5 @@
 {"recv":1796936046536,"amount":"0.096","price":"3588.9","remainAmount":"0","side":"Sell","symbol":"XAUUSDT","symbolId":"21003","ts":"1796936046342","walletId":"0x62B3410ba83C76E185f1Bee8ED306a3643C154F5"}
 {"recv":1796936218026,"amount":"1.4041","price":"47043","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796936217829","walletId":"0xbb7f9d766B079dBe4A5699Bfd0fA6A689410920D"}
 {"recv":1796936218026,"amount":"0.0417","price":"47038","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796936217829","walletId":"0x670a927C43c8eCa516E0F125e49451BB1C58Ef66"}
+{"recv":1796936257951,"amount":"44","price":"29.69","remainAmount":"0","side":"Sell","symbol":"SOXLUSDT","symbolId":"21104","ts":"1796936254079","walletId":"0xFa90b9E194A9B93Ac6a7935C96940A6C01B0684E"}
+{"recv":1796936260743,"amount":"91379","price":"0.04703","remainAmount":"0","side":"Sell","symbol":"DOGEUSDT","symbolId":"20004","ts":"1796936260522","walletId":"0xaf10bbeebCC046aE61c4f2572504540703c00cE3"}
