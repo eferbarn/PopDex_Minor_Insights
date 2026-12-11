@@ -28,3 +28,10 @@
 {"recv":1796958034950,"amount":"0.0004","price":"46348","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796958034673","walletId":"0x49F8ab07C07ACA3C502120cac049e4Ff7709322B"}
 {"recv":1796958036526,"amount":"0.2644","price":"46320","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796958036243","walletId":"0xe4B26526b9b93d6cBb1e849A364b9599A220f168"}
 {"recv":1796958036526,"amount":"0.0012","price":"46321","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796958036243","walletId":"0x2E34C9a099a37B5F5BA0e6B88ACfBCB834cC2E57"}
+{"recv":1796958041859,"amount":"18","price":"77.29","remainAmount":"0","side":"Sell","symbol":"CLUSDT","symbolId":"21001","ts":"1796958038688","walletId":"0x7B490C27b37fBC4c7234c45B9196E824190ac7Ec"}
+{"recv":1796958056575,"amount":"3","price":"57.4","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1796958056397","walletId":"0xAbfE0718b773b5165Ae4FcD0AE552486F73Ed44A"}
+{"recv":1796958057269,"amount":"1054.7","price":"0.56353","remainAmount":"0","side":"Sell","symbol":"SUIUSDT","symbolId":"20014","ts":"1796958057057","walletId":"0x82819766D9A48e05311F7B9c36Ebb3E482eEb725"}
+{"recv":1796958057696,"amount":"0.0675","price":"46268","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796958057504","walletId":"0xCda7b906d56ad95655314BbAb3504b46D3c37bb8"}
+{"recv":1796958057696,"amount":"0.1605","price":"46268","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796958057504","walletId":"0x3143a727e271ab58e826ec3B9934116a18A9d54A"}
+{"recv":1796958376952,"amount":"0.4231","price":"46205","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796958376775","walletId":"0xD7f44bc9ce4391f5A84F7872E6b000416ba014F3"}
+{"recv":1796958376952,"amount":"0.0024","price":"46203","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796958376775","walletId":"0x9ED37787c84FD142595452DCCC9cEf9613aa4284"}
