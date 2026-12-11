@@ -227,3 +227,5 @@
 {"s":"XAUUSDT","usd":27692.48,"block":"115651510","createdAt":"1796989480552","execId":"993438914419097745","price":"3739.7","side":"Sell","size":"7.405"}
 {"s":"BTCUSDT","usd":29004.34,"block":"115660581","createdAt":"1796990465170","execId":"993516833715782264","price":"46925","side":"Sell","size":"0.6181"}
 {"s":"BTCUSDT","usd":27070.75,"block":"115662864","createdAt":"1796990712962","execId":"993536444536455387","price":"46819","side":"Sell","size":"0.5782"}
+{"s":"SOLUSDT","usd":28719.15,"block":"115666009","createdAt":"1796991053549","execId":"993563459880748969","price":"57.436","side":"Sell","size":"500.02"}
+{"s":"SOLUSDT","usd":31312.61,"block":"115666009","createdAt":"1796991053549","execId":"993563459880748965","price":"57.448","side":"Sell","size":"545.06"}
