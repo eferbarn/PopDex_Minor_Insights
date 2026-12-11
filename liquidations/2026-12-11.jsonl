@@ -80,3 +80,4 @@
 {"recv":1796976024062,"amount":"74694","price":"0.02129","remainAmount":"0","side":"Sell","symbol":"XPLUSDT","symbolId":"20037","ts":"1796976023855","walletId":"0x4fa7FA17aC30B2E090C813cAb9bC8F58B661eBcB"}
 {"recv":1796976716248,"amount":"1033","price":"0.03973","remainAmount":"0","side":"Sell","symbol":"STRKUSDT","symbolId":"20036","ts":"1796976716068","walletId":"0x5dEC269E47FF143FD184a7aF125B339A4c60315b"}
 {"recv":1796976918099,"amount":"1706","price":"0.1197","remainAmount":"0","side":"Sell","symbol":"XLMUSDT","symbolId":"20019","ts":"1796976917913","walletId":"0x2AFaf1cde89485D3e48A4DAe5a5D0B14002Db400"}
+{"recv":1796977673025,"amount":"0.0055","price":"46668","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1796977672852","walletId":"0xb34c41cf6e08957d5e41BA262065DfB369f1d3E1"}
