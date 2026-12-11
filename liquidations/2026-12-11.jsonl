@@ -105,3 +105,10 @@
 {"recv":1796995924987,"amount":"352","price":"0.1181","remainAmount":"0","side":"Sell","symbol":"XLMUSDT","symbolId":"20019","ts":"1796995924784","walletId":"0xE58e4665caE8c3849CC7CD9774Fa1A025FaCf6ec"}
 {"recv":1796996087137,"amount":"23.7","price":"0.7646","remainAmount":"0","side":"Sell","symbol":"XRPUSDT","symbolId":"20003","ts":"1796996086954","walletId":"0x85003b1D95181949cD1961f5c62e9077C7E777c9"}
 {"recv":1796997221176,"amount":"0.0123","price":"46360","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796997221007","walletId":"0x363d561Be4110b79dAAe2598578D7D0BE373b793"}
+{"recv":1796997613763,"amount":"0.91","price":"1436.9","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796997613572","walletId":"0x6c777B52cDA664E56BD125112C2FC74ee189970b"}
+{"recv":1796997617648,"amount":"0.0091","price":"46342","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796997617383","walletId":"0x6da01636C6d1cCc1fB0821C5E916c1F212E251af"}
+{"recv":1796997620724,"amount":"0.0699","price":"46301","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796997620445","walletId":"0x54202CBB39a3d05a218973a59546483b9B486Ea1"}
+{"recv":1796997893454,"amount":"0.7176","price":"46292","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796997893248","walletId":"0xDc65536BD8d3ce943E2303ee6FB74B6695121104"}
+{"recv":1796997977870,"amount":"0.0118","price":"46196","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796997977681","walletId":"0xd21751B9dC5F8Def7569DECCc69f2Ce0Ffb1a0eA"}
+{"recv":1796997979931,"amount":"0.389","price":"1430.4","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1796997979755","walletId":"0xd4691C8d215BD5af476C97EF760021c452499696"}
+{"recv":1796997980795,"amount":"0.0254","price":"46155","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1796997980625","walletId":"0x43CED08B0Ea7fD1E2cA1Dc1079C76da94722a5f6"}
