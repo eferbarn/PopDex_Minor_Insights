@@ -26,3 +26,4 @@
 {"recv":1797138066076,"amount":"0.19","price":"739.93","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1797138065857","walletId":"0x148Ae31B36B8e3b21f7c9Ae9E3B8A0BC9B6E3BcC"}
 {"recv":1797138067310,"amount":"38546","price":"0.04924","remainAmount":"0","side":"Buy","symbol":"DOGEUSDT","symbolId":"20004","ts":"1797138067090","walletId":"0xCa8f824ede41DeeAf3C8237A7FAb53C4596a0919"}
 {"recv":1797145162621,"amount":"22.83","price":"57.733","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1797145162420","walletId":"0x3CDa0Ce4C19466Eaf3E48F69985EAfeb9E5A5641"}
+{"recv":1797146931499,"amount":"369","price":"0.0529","remainAmount":"0","side":"Sell","symbol":"CASHCATUSDT","symbolId":"20030","ts":"1797146931335","walletId":"0x5130C120b8883C17A60448e36830A1bF3Edf5BD7"}
