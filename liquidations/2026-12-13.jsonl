@@ -5,3 +5,4 @@
 {"recv":1797128587424,"amount":"398","price":"0.15857","remainAmount":"0","side":"Buy","symbol":"PONSUSDT","symbolId":"20028","ts":"1797128587264","walletId":"0x5CD3DB0EFdA552376e535615BCc6Ac13d3B56733"}
 {"recv":1797131230689,"amount":"0.078","price":"1479.4","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1797131230529","walletId":"0x8315301efcaAB894DFEb248374449298facfD100"}
 {"recv":1797132431374,"amount":"1448","price":"0.14259","remainAmount":"0","side":"Sell","symbol":"PONSUSDT","symbolId":"20028","ts":"1797132431198","walletId":"0x718fB69d48E9cA80bdd3536f1B7540597de2d83f"}
+{"recv":1797133287808,"amount":"20","price":"2.461","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1797133287630","walletId":"0x65e15cC9FFb7f121905a90DB308e714Ee0F020Be"}
