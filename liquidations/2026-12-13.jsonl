@@ -76,3 +76,4 @@
 {"recv":1797179954293,"amount":"0.0834","price":"47252","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797179954078","walletId":"0x59CAbF209EfC3C2A9015086B0133Ec060AE747D6"}
 {"recv":1797180045963,"amount":"577","price":"2.468","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1797180045785","walletId":"0xE450861a4E0FA95E3D5280c581C9Ab3c9F934CAD"}
 {"recv":1797181146805,"amount":"4933","price":"0.14277","remainAmount":"0","side":"Sell","symbol":"PONSUSDT","symbolId":"20028","ts":"1797181146644","walletId":"0xBE7df08bd5b1c130825E26987C072329F26FA563"}
+{"recv":1797181584900,"amount":"20041","price":"0.003593","remainAmount":"0","side":"Sell","symbol":"kPEPEUSDT","symbolId":"20007","ts":"1797181584738","walletId":"0x499043d7b477813E64c0AF26CA54ef801a6D263D"}
