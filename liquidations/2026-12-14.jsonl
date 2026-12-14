@@ -273,3 +273,5 @@
 {"recv":1797288489226,"amount":"100","price":"2.258","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1797288489013","walletId":"0x3c4797828279c77871781a9593A7B86c779a4e47"}
 {"recv":1797288490942,"amount":"0.0183","price":"44903","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797288490757","walletId":"0x3cDA7281e18AA98c011b2D7785d5975A4907Bf35"}
 {"recv":1797288492401,"amount":"0.2199","price":"44887","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797288492193","walletId":"0x1a6a8220823B7560054E1B1F7A7f666366e32B7d"}
+{"recv":1797288956736,"amount":"22478.1","price":"0.7333","remainAmount":"0","side":"Sell","symbol":"XRPUSDT","symbolId":"20003","ts":"1797288956565","walletId":"0xc31Bbda5DE47876382b998E5d2b5a662D12a5b42"}
+{"recv":1797289030025,"amount":"2922","price":"0.13034","remainAmount":"0","side":"Sell","symbol":"PONSUSDT","symbolId":"20028","ts":"1797289029846","walletId":"0xD42Ca905d635A6e694eE62D1032743e363A217C1"}
