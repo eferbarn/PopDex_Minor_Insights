@@ -141,3 +141,13 @@
 {"s":"BTCUSDT","usd":152467.63,"block":"117957625","createdAt":"1797239258729","execId":"1013248291430728058","price":"46929","side":"Buy","size":"3.2489"}
 {"s":"BTCUSDT","usd":55410.39,"block":"117961002","createdAt":"1797239625258","execId":"1013277299639845035","price":"46950","side":"Sell","size":"1.1802"}
 {"s":"ETHUSDT","usd":27286.37,"block":"117962124","createdAt":"1797239746922","execId":"1013286937546457210","price":"1469.3","side":"Buy","size":"18.571"}
+{"s":"BTCUSDT","usd":77999.39,"block":"117969997","createdAt":"1797240601578","execId":"1013354566101500670","price":"46900","side":"Sell","size":"1.6631"}
+{"s":"BTCUSDT","usd":77999.39,"block":"117969998","createdAt":"1797240601688","execId":"1013354574691435202","price":"46900","side":"Sell","size":"1.6631"}
+{"s":"BTCUSDT","usd":77999.39,"block":"117969998","createdAt":"1797240601688","execId":"1013354574691435200","price":"46900","side":"Sell","size":"1.6631"}
+{"s":"BTCUSDT","usd":77999.39,"block":"117969998","createdAt":"1797240601688","execId":"1013354574691435194","price":"46900","side":"Sell","size":"1.6631"}
+{"s":"ETHUSDT","usd":33838.51,"block":"117970019","createdAt":"1797240604004","execId":"1013354755080061493","price":"1464.3","side":"Buy","size":"23.109"}
+{"s":"ETHUSDT","usd":31365.31,"block":"117970019","createdAt":"1797240604004","execId":"1013354755080061491","price":"1464.3","side":"Buy","size":"21.42"}
+{"s":"ETHUSDT","usd":37913.66,"block":"117970019","createdAt":"1797240604004","execId":"1013354755080061489","price":"1464.3","side":"Buy","size":"25.892"}
+{"s":"ETHUSDT","usd":27572.77,"block":"117970019","createdAt":"1797240604004","execId":"1013354755080061487","price":"1464.3","side":"Buy","size":"18.83"}
+{"s":"ETHUSDT","usd":33777.01,"block":"117970019","createdAt":"1797240604004","execId":"1013354755080061485","price":"1464.3","side":"Buy","size":"23.067"}
+{"s":"BTCUSDT","usd":29344.66,"block":"117971491","createdAt":"1797240764097","execId":"1013367399463780382","price":"46854","side":"Buy","size":"0.6263"}
