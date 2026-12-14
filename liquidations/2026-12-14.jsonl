@@ -277,3 +277,4 @@
 {"recv":1797289030025,"amount":"2922","price":"0.13034","remainAmount":"0","side":"Sell","symbol":"PONSUSDT","symbolId":"20028","ts":"1797289029846","walletId":"0xD42Ca905d635A6e694eE62D1032743e363A217C1"}
 {"recv":1797290508522,"amount":"0.0031","price":"45874","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797290508329","walletId":"0x600dc6c916425033138980BDE5Ed4a32020C9C8a"}
 {"recv":1797290512982,"amount":"0.0292","price":"45916","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797290512802","walletId":"0xAEA50154eF53C255eaDdbd2F30b5AAE26197F408"}
+{"recv":1797292225622,"amount":"0.166","price":"1392.7","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1797292225428","walletId":"0x9Bb990831eD0d3D303f630E1fd770d9B1442706f"}
