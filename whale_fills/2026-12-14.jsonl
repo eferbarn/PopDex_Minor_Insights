@@ -237,3 +237,13 @@
 {"s":"BTCUSDT","usd":59685.3,"block":"118135997","createdAt":"1797258625760","execId":"1014780495243773727","price":"46812","side":"Buy","size":"1.275"}
 {"s":"BTCUSDT","usd":55135.17,"block":"118135997","createdAt":"1797258625760","execId":"1014780495243773725","price":"46812","side":"Buy","size":"1.1778"}
 {"s":"BTCUSDT","usd":35100.55,"block":"118136792","createdAt":"1797258713961","execId":"1014787324241773922","price":"46882","side":"Sell","size":"0.7487"}
+{"s":"BTCUSDT","usd":32304.47,"block":"118141058","createdAt":"1797259184664","execId":"1014823968902742495","price":"46961","side":"Buy","size":"0.6879"}
+{"s":"BTCUSDT","usd":58764.88,"block":"118141811","createdAt":"1797259267671","execId":"1014830437123490320","price":"46847","side":"Sell","size":"1.2544"}
+{"s":"BTCUSDT","usd":62519.38,"block":"118141857","createdAt":"1797259272792","execId":"1014830832260481547","price":"46831","side":"Buy","size":"1.335"}
+{"s":"BTCUSDT","usd":64626.78,"block":"118141857","createdAt":"1797259272792","execId":"1014830832260481545","price":"46831","side":"Buy","size":"1.38"}
+{"s":"BTCUSDT","usd":56894.98,"block":"118141857","createdAt":"1797259272792","execId":"1014830832260481543","price":"46831","side":"Buy","size":"1.2149"}
+{"s":"NVDAUSDT","usd":26342.87,"block":"118142680","createdAt":"1797259363481","execId":"1014837901776650683","price":"129.36","side":"Sell","size":"203.64"}
+{"s":"NVDAUSDT","usd":25839.07,"block":"118142680","createdAt":"1797259363481","execId":"1014837901776650681","price":"129.37","side":"Sell","size":"199.73"}
+{"s":"BTCUSDT","usd":33813.0,"block":"118144061","createdAt":"1797259515418","execId":"1014849764476322775","price":"46800","side":"Sell","size":"0.7225"}
+{"s":"BTCUSDT","usd":42003.0,"block":"118144061","createdAt":"1797259515418","execId":"1014849764476322771","price":"46800","side":"Sell","size":"0.8975"}
+{"s":"BTCUSDT","usd":35993.88,"block":"118144061","createdAt":"1797259515418","execId":"1014849764476322769","price":"46800","side":"Sell","size":"0.7691"}
