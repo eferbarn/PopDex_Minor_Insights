@@ -85,3 +85,5 @@
 {"recv":1797318582809,"amount":"0.0062","price":"44334","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797318582635","walletId":"0x1C1a432B2a5F161215c79bEc8036E45b6DA0c8f1"}
 {"recv":1797318585754,"amount":"0.0046","price":"44343","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797318585568","walletId":"0xddcc4B6c26B3b96a32A2eEc23714Dadc7Aa6d3fD"}
 {"recv":1797318903755,"amount":"0.24","price":"59.202","remainAmount":"0","side":"Sell","symbol":"HYPEUSDT","symbolId":"20006","ts":"1797318903568","walletId":"0xcF8fd4BF7D37C54a7a478E2c8528986F26C328cA"}
+{"recv":1797319203315,"amount":"0.25","price":"58.886","remainAmount":"0","side":"Sell","symbol":"HYPEUSDT","symbolId":"20006","ts":"1797319203126","walletId":"0x592B2b109849D2A5B18aA716A8Eb05bc4285A47e"}
+{"recv":1797319434161,"amount":"3.87","price":"48.96","remainAmount":"0","side":"Sell","symbol":"ZHIPUUSDT","symbolId":"21119","ts":"1797319433988","walletId":"0x460A04E489aCFfeb58f245577185d16635e8C481"}
