@@ -143,3 +143,10 @@
 {"recv":1797344046472,"amount":"0.21","price":"618.75","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1797344046259","walletId":"0x606C5B9209009Be3FBFD2833ab21f80089D94886"}
 {"recv":1797344085660,"amount":"0.55","price":"41.276","remainAmount":"0","side":"Sell","symbol":"XAGUSDT","symbolId":"21004","ts":"1797344085464","walletId":"0xa19974eC6D1e771958419De3C351445b5f261fb8"}
 {"recv":1797344088602,"amount":"8.111","price":"1380.3","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1797344088409","walletId":"0x3A8195B96637e3F23605C88a7F5a7dF7418EB2ab"}
+{"recv":1797345175243,"amount":"1774.18","price":"55.545","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1797345174942","walletId":"0xBa89cD54C85Ca996a92A41dDab77f71890b581f4"}
+{"recv":1797345181128,"amount":"0.012","price":"44842","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797345180907","walletId":"0x1C1a432B2a5F161215c79bEc8036E45b6DA0c8f1"}
+{"recv":1797345184384,"amount":"0.0018","price":"44814","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797345183925","walletId":"0xD8Cb29A173d37161942D04572fBB7991Dd3D4D4C"}
+{"recv":1797345184384,"amount":"0.0013","price":"44816","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797345183925","walletId":"0x4A77CF07Fd6449BE085eaB24f051c05CAb582F4f"}
+{"recv":1797345253514,"amount":"0.0491","price":"44768","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797345253298","walletId":"0x4A40f3B6dDAbcFc01f39d92703b633C799Cf41ec"}
+{"recv":1797345253514,"amount":"0.0093","price":"44758","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797345253298","walletId":"0xA9080F1a4BDcd5316E16E49757094EF60848685E"}
+{"recv":1797345259507,"amount":"0.0134","price":"44739","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797345259254","walletId":"0x747143Eb9EEf4028fcAA6AE388cbc8FaE3181d5b"}
