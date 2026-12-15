@@ -155,3 +155,10 @@
 {"recv":1797346320292,"amount":"5.076","price":"1403.8","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1797346320043","walletId":"0x07c13D30cf6F0cdDc1F2c0916eD5762E84e32277"}
 {"recv":1797346333888,"amount":"0.23","price":"1404.1","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1797346333703","walletId":"0xC9E0B0670138af8bf03fb5B10263f7865fd3d19c"}
 {"recv":1797346630633,"amount":"0.0079","price":"44786","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797346630438","walletId":"0x4A40f3B6dDAbcFc01f39d92703b633C799Cf41ec"}
+{"recv":1797347006441,"amount":"23","price":"603.57","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1797347006173","walletId":"0xc34F964F3C0b19fc46b6927c39b95c3A68E87931"}
+{"recv":1797347049526,"amount":"0.9056","price":"44768","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797347049299","walletId":"0xc36f2fe0f39a46a45c89bbF92D2531F7D1389062"}
+{"recv":1797347052255,"amount":"696.48","price":"55.238","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1797347052055","walletId":"0xf89D1805F58950e6acd38C824026fe8f78645bCe"}
+{"recv":1797347056691,"amount":"817.04","price":"55.217","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1797347056466","walletId":"0xBa89cD54C85Ca996a92A41dDab77f71890b581f4"}
+{"recv":1797347124920,"amount":"0.0235","price":"44660","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797347124632","walletId":"0x4A40f3B6dDAbcFc01f39d92703b633C799Cf41ec"}
+{"recv":1797347129293,"amount":"531.1","price":"0.53118","remainAmount":"0","side":"Sell","symbol":"SUIUSDT","symbolId":"20014","ts":"1797347129030","walletId":"0x580B78BA5D3Ee004750bFFfa939A302810fdBA7e"}
+{"recv":1797347203857,"amount":"0.39","price":"595.78","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1797347203592","walletId":"0xCAA51da880d57039918FD94f6b034f4bf4B96108"}
