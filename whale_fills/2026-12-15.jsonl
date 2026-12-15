@@ -44,3 +44,13 @@
 {"s":"BTCUSDT","usd":78000.98,"block":"118507521","createdAt":"1797299078968","execId":"1017971862103131388","price":"45556","side":"Sell","size":"1.7122"}
 {"s":"BTCUSDT","usd":43086.86,"block":"118507521","createdAt":"1797299078968","execId":"1017971862103131376","price":"45556","side":"Sell","size":"0.9458"}
 {"s":"BTCUSDT","usd":32144.31,"block":"118507521","createdAt":"1797299078968","execId":"1017971862103131355","price":"45556","side":"Sell","size":"0.7056"}
+{"s":"BTCUSDT","usd":41942.61,"block":"118519630","createdAt":"1797300396596","execId":"1018075877621105295","price":"45719","side":"Buy","size":"0.9174"}
+{"s":"BTCUSDT","usd":36054.0,"block":"118519630","createdAt":"1797300396596","execId":"1018075877621105293","price":"45719","side":"Buy","size":"0.7886"}
+{"s":"BTCUSDT","usd":40068.13,"block":"118519630","createdAt":"1797300396596","execId":"1018075877621105288","price":"45719","side":"Buy","size":"0.8764"}
+{"s":"BTCUSDT","usd":38211.94,"block":"118519630","createdAt":"1797300396596","execId":"1018075877621105286","price":"45719","side":"Buy","size":"0.8358"}
+{"s":"BTCUSDT","usd":35852.84,"block":"118519630","createdAt":"1797300396596","execId":"1018075877621105283","price":"45719","side":"Buy","size":"0.7842"}
+{"s":"BTCUSDT","usd":42691.47,"block":"118519630","createdAt":"1797300396596","execId":"1018075877621105281","price":"45718","side":"Buy","size":"0.9338"}
+{"s":"BTCUSDT","usd":78287.5,"block":"118519630","createdAt":"1797300396596","execId":"1018075877621105273","price":"45718","side":"Buy","size":"1.7124"}
+{"s":"BTCUSDT","usd":31227.02,"block":"118522666","createdAt":"1797300726998","execId":"1018101956662526413","price":"45547","side":"Sell","size":"0.6856"}
+{"s":"BTCUSDT","usd":40731.79,"block":"118522667","createdAt":"1797300727107","execId":"1018101965252460973","price":"45546","side":"Sell","size":"0.8943"}
+{"s":"BTCUSDT","usd":64042.23,"block":"118522667","createdAt":"1797300727107","execId":"1018101965252460964","price":"45546","side":"Sell","size":"1.4061"}
