@@ -173,3 +173,4 @@
 {"recv":1797350875095,"amount":"1.8","price":"14.979","remainAmount":"0","side":"Buy","symbol":"SNXXUSDT","symbolId":"21154","ts":"1797350874862","walletId":"0xC9E0B0670138af8bf03fb5B10263f7865fd3d19c"}
 {"recv":1797351741410,"amount":"0.0056","price":"45313","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797351741218","walletId":"0xD69686d1965Be7A56fB9a0B42BeECEc0699fB534"}
 {"recv":1797351971936,"amount":"683.55","price":"134.83","remainAmount":"0","side":"Buy","symbol":"ANTUSDT","symbolId":"21147","ts":"1797351971740","walletId":"0xf58aCdC969b08639Ef752D4e3056d046BB869e8b"}
+{"recv":1797355643772,"amount":"3957","price":"0.00721","remainAmount":"0","side":"Sell","symbol":"MONUSDT","symbolId":"20040","ts":"1797355643605","walletId":"0x962Cf17755aC88245b26eb388152919af23b6F02"}
