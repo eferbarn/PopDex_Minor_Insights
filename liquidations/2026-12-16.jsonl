@@ -3,3 +3,4 @@
 {"recv":1797379773566,"amount":"46.55","price":"114.21","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1797379773387","walletId":"0x92FC319D351E8Df6F0cd08233C03bFe79307E93c"}
 {"recv":1797380028257,"amount":"110.75","price":"114.17","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1797380028070","walletId":"0x51FCaf645D8E2d7Da21c3F391cc098D64205808A"}
 {"recv":1797380035787,"amount":"3.74","price":"57.83","remainAmount":"0","side":"Buy","symbol":"SOXSUSDT","symbolId":"21155","ts":"1797380035604","walletId":"0xBCa5f5E74Ab6cb954438a23Ce71C3e1114a64C08"}
+{"recv":1797380343206,"amount":"0.75","price":"61.54","remainAmount":"0","side":"Sell","symbol":"HOODUSDT","symbolId":"21126","ts":"1797380343029","walletId":"0x5d9731c37622A6F48c47DA86E4cc8Cc4cabC0458"}
