@@ -151,3 +151,8 @@
 {"recv":1797435681835,"amount":"0.0105","price":"42537","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797435681616","walletId":"0x15023e8F8E3De639e16fD58349d004a89d8a212D"}
 {"recv":1797435728695,"amount":"0.0016","price":"42482","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797435728396","walletId":"0x652cfD26D78262138A1735C22BBB11372C65d178"}
 {"recv":1797436211347,"amount":"0.1815","price":"43162","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797436211160","walletId":"0x03CC4B5BA3d36F4a59F9Be211601098bf2C6E2a2"}
+{"recv":1797436512927,"amount":"228","price":"2.132","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1797436512718","walletId":"0xab0F44b600b032aCb9bb8eEFE90d58a1b983ebB3"}
+{"recv":1797436517505,"amount":"0.004","price":"3522.3","remainAmount":"0","side":"Sell","symbol":"XAUUSDT","symbolId":"21003","ts":"1797436517321","walletId":"0x7fcC6df9beF04BC038b5bF4BAAeD6Baa51F093f9"}
+{"recv":1797436538778,"amount":"10","price":"60.849","remainAmount":"0","side":"Sell","symbol":"HYPEUSDT","symbolId":"20006","ts":"1797436538561","walletId":"0x52A78e51456b5853A685d77A424bFB9F00493E0D"}
+{"recv":1797436727732,"amount":"1.6","price":"40.349","remainAmount":"0","side":"Sell","symbol":"XAGUSDT","symbolId":"21004","ts":"1797436727548","walletId":"0x12A687BF1456755C4BEFeb98F7b4Fb6aa1de1AE5"}
+{"recv":1797436884359,"amount":"47","price":"2.126","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1797436884177","walletId":"0x606C5B9209009Be3FBFD2833ab21f80089D94886"}
