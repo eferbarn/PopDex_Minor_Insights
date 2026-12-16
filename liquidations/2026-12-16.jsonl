@@ -156,3 +156,4 @@
 {"recv":1797436538778,"amount":"10","price":"60.849","remainAmount":"0","side":"Sell","symbol":"HYPEUSDT","symbolId":"20006","ts":"1797436538561","walletId":"0x52A78e51456b5853A685d77A424bFB9F00493E0D"}
 {"recv":1797436727732,"amount":"1.6","price":"40.349","remainAmount":"0","side":"Sell","symbol":"XAGUSDT","symbolId":"21004","ts":"1797436727548","walletId":"0x12A687BF1456755C4BEFeb98F7b4Fb6aa1de1AE5"}
 {"recv":1797436884359,"amount":"47","price":"2.126","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1797436884177","walletId":"0x606C5B9209009Be3FBFD2833ab21f80089D94886"}
+{"recv":1797437173937,"amount":"8.47","price":"115.28","remainAmount":"0","side":"Sell","symbol":"NVDAUSDT","symbolId":"21105","ts":"1797437173730","walletId":"0x6C14E0a4bce88804F5100c2A5A9e26Cd2b81D78c"}
