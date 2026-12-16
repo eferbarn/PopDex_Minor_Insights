@@ -438,3 +438,13 @@
 {"s":"ETHUSDT","usd":28912.31,"block":"119755455","createdAt":"1797434767829","execId":"1028691533538263406","price":"1320.8","side":"Buy","size":"21.89"}
 {"s":"ETHUSDT","usd":36685.22,"block":"119755455","createdAt":"1797434767829","execId":"1028691533538263404","price":"1320.8","side":"Buy","size":"27.775"}
 {"s":"BTCUSDT","usd":51067.23,"block":"119757647","createdAt":"1797435008198","execId":"1028710362674888882","price":"43062","side":"Sell","size":"1.1859"}
+{"s":"BTCUSDT","usd":27839.38,"block":"119761968","createdAt":"1797435481574","execId":"1028747479782262402","price":"42843","side":"Sell","size":"0.6498"}
+{"s":"BTCUSDT","usd":40821.2,"block":"119762820","createdAt":"1797435574642","execId":"1028754798406533490","price":"42794","side":"Buy","size":"0.9539"}
+{"s":"ETHUSDT","usd":27468.33,"block":"119763117","createdAt":"1797435607243","execId":"1028757349617107333","price":"1311.2","side":"Sell","size":"20.949"}
+{"s":"ETHUSDT","usd":37344.29,"block":"119763117","createdAt":"1797435607243","execId":"1028757349617107331","price":"1311.2","side":"Sell","size":"28.481"}
+{"s":"ETHUSDT","usd":60859.62,"block":"119763684","createdAt":"1797435669393","execId":"1028762220110021007","price":"1310.5","side":"Sell","size":"46.44"}
+{"s":"ETHUSDT","usd":43525.03,"block":"119763684","createdAt":"1797435669393","execId":"1028762220110021003","price":"1310.6","side":"Sell","size":"33.21"}
+{"s":"ETHUSDT","usd":56799.18,"block":"119763684","createdAt":"1797435669393","execId":"1028762220110021001","price":"1310.7","side":"Sell","size":"43.335"}
+{"s":"BTCUSDT","usd":43239.32,"block":"119763692","createdAt":"1797435670268","execId":"1028762288829497798","price":"42676","side":"Sell","size":"1.0132"}
+{"s":"ETHUSDT","usd":30403.97,"block":"119763777","createdAt":"1797435679629","execId":"1028763018973938263","price":"1309.5","side":"Sell","size":"23.218"}
+{"s":"BTCUSDT","usd":28630.91,"block":"119764651","createdAt":"1797435775378","execId":"1028770526576771867","price":"42771","side":"Buy","size":"0.6694"}
