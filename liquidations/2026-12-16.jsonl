@@ -200,3 +200,5 @@
 {"recv":1797451073823,"amount":"1926","price":"0.06418","remainAmount":"0","side":"Buy","symbol":"FARTCOINUSDT","symbolId":"20049","ts":"1797451073617","walletId":"0x6Dd7D724598363A42BEE6A0cF7E771Cbb6772dBe"}
 {"recv":1797451448670,"amount":"0.0529","price":"44077","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797451448426","walletId":"0x045D6a706f8de7cB2695C4D7a44d4D3D7e0c2d15"}
 {"recv":1797453280036,"amount":"0.1001","price":"44144","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797453279742","walletId":"0x894b5854f1f566b50B5F890b2A07FE01F8cd2f62"}
+{"recv":1797453629587,"amount":"0.12","price":"624.96","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1797453629400","walletId":"0x600dc6c916425033138980BDE5Ed4a32020C9C8a"}
+{"recv":1797453847680,"amount":"0.162","price":"833.06","remainAmount":"0","side":"Buy","symbol":"MUUSDT","symbolId":"21103","ts":"1797453847510","walletId":"0x7Ca708f34f1C3e28c94E69485Bc179c2d9d006e9"}
