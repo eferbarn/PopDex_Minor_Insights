@@ -10,3 +10,5 @@
 {"recv":1797381872916,"amount":"0.33","price":"628.72","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1797381872733","walletId":"0x7AD80bD971012C47248fEca08D5866bd1AD3c7D1"}
 {"recv":1797385103837,"amount":"0.0781","price":"6663.7","remainAmount":"0","side":"Sell","symbol":"US500USDT","symbolId":"21005","ts":"1797385103670","walletId":"0xB9F07864c2c12E30E421F9DE768f6C476861A201"}
 {"recv":1797385519741,"amount":"6.04","price":"41.47","remainAmount":"0","side":"Buy","symbol":"LTCUSDT","symbolId":"20026","ts":"1797385519557","walletId":"0x2CF49Ccb58429Ad41CB05B521221FA7bEfAbF217"}
+{"recv":1797388747176,"amount":"4.15","price":"55.69","remainAmount":"0","side":"Buy","symbol":"SOLUSDT","symbolId":"20002","ts":"1797388746989","walletId":"0xDf7760100B3ac3c4D46A1a1527C304897186Dda0"}
+{"recv":1797389177117,"amount":"4040","price":"0.06248","remainAmount":"0","side":"Buy","symbol":"FARTCOINUSDT","symbolId":"20049","ts":"1797389176939","walletId":"0x6Dd7D724598363A42BEE6A0cF7E771Cbb6772dBe"}
