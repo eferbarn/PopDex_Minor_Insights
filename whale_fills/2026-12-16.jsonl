@@ -553,3 +553,10 @@
 {"s":"BTCUSDT","usd":80207.51,"block":"119880289","createdAt":"1797448387439","execId":"1029763849433122043","price":"43513","side":"Sell","size":"1.8433"}
 {"s":"BTCUSDT","usd":56078.27,"block":"119880290","createdAt":"1797448387548","execId":"1029763858023055858","price":"43512","side":"Sell","size":"1.2888"}
 {"s":"ETHUSDT","usd":28450.4,"block":"119885157","createdAt":"1797448917026","execId":"1029805665234715490","price":"1342","side":"Buy","size":"21.2"}
+{"s":"BTCUSDT","usd":31313.42,"block":"119888600","createdAt":"1797449291453","execId":"1029835240379515615","price":"43612","side":"Buy","size":"0.718"}
+{"s":"ETHUSDT","usd":58006.14,"block":"119888605","createdAt":"1797449291996","execId":"1029835283329188056","price":"1346.1","side":"Sell","size":"43.092"}
+{"s":"ETHUSDT","usd":25666.65,"block":"119888605","createdAt":"1797449291996","execId":"1029835283329188054","price":"1346.2","side":"Sell","size":"19.066"}
+{"s":"ETHUSDT","usd":47978.57,"block":"119888605","createdAt":"1797449291996","execId":"1029835283329188046","price":"1346.2","side":"Sell","size":"35.64"}
+{"s":"BTCUSDT","usd":51612.68,"block":"119891546","createdAt":"1797449611816","execId":"1029860546326823038","price":"43555","side":"Sell","size":"1.185"}
+{"s":"ETHUSDT","usd":31465.22,"block":"119891579","createdAt":"1797449615412","execId":"1029860829794664577","price":"1345.3","side":"Sell","size":"23.389"}
+{"s":"ETHUSDT","usd":62475.73,"block":"119891579","createdAt":"1797449615412","execId":"1029860829794664575","price":"1345.3","side":"Sell","size":"46.44"}
