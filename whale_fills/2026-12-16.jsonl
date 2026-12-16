@@ -605,3 +605,13 @@
 {"s":"BTCUSDT","usd":55572.89,"block":"119919479","createdAt":"1797452651785","execId":"1030100488969781445","price":"43710","side":"Sell","size":"1.2714"}
 {"s":"BTCUSDT","usd":48076.63,"block":"119919479","createdAt":"1797452651785","execId":"1030100488969781443","price":"43710","side":"Sell","size":"1.0999"}
 {"s":"BTCUSDT","usd":71181.74,"block":"119919479","createdAt":"1797452651785","execId":"1030100488969781441","price":"43710","side":"Sell","size":"1.6285"}
+{"s":"BTCUSDT","usd":82164.38,"block":"119922029","createdAt":"1797452929156","execId":"1030122393302991245","price":"43751","side":"Sell","size":"1.878"}
+{"s":"BTCUSDT","usd":32962.76,"block":"119922029","createdAt":"1797452929156","execId":"1030122393302991243","price":"43752","side":"Sell","size":"0.7534"}
+{"s":"BTCUSDT","usd":39398.68,"block":"119922029","createdAt":"1797452929156","execId":"1030122393302991241","price":"43752","side":"Sell","size":"0.9005"}
+{"s":"BTCUSDT","usd":65251.73,"block":"119922029","createdAt":"1797452929156","execId":"1030122393302991239","price":"43752","side":"Sell","size":"1.4914"}
+{"s":"BTCUSDT","usd":68485.01,"block":"119922029","createdAt":"1797452929156","execId":"1030122393302991237","price":"43752","side":"Sell","size":"1.5653"}
+{"s":"BTCUSDT","usd":26872.48,"block":"119922029","createdAt":"1797452929156","execId":"1030122393302991235","price":"43752","side":"Sell","size":"0.6142"}
+{"s":"BTCUSDT","usd":47427.17,"block":"119922029","createdAt":"1797452929156","execId":"1030122393302991233","price":"43752","side":"Sell","size":"1.084"}
+{"s":"BTCUSDT","usd":108881.23,"block":"119922029","createdAt":"1797452929156","execId":"1030122393302991231","price":"43752","side":"Sell","size":"2.4886"}
+{"s":"ETHUSDT","usd":44758.14,"block":"119923129","createdAt":"1797453048997","execId":"1030131842231042264","price":"1353.6","side":"Sell","size":"33.066"}
+{"s":"BTCUSDT","usd":30677.42,"block":"119925207","createdAt":"1797453275348","execId":"1030149692115124724","price":"43919","side":"Buy","size":"0.6985"}

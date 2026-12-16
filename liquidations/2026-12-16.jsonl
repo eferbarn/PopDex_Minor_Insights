@@ -199,3 +199,4 @@
 {"recv":1797450582653,"amount":"7.484","price":"1358.2","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1797450582450","walletId":"0x758652cB4676242196Cc55Aea12a76A9387A63bd"}
 {"recv":1797451073823,"amount":"1926","price":"0.06418","remainAmount":"0","side":"Buy","symbol":"FARTCOINUSDT","symbolId":"20049","ts":"1797451073617","walletId":"0x6Dd7D724598363A42BEE6A0cF7E771Cbb6772dBe"}
 {"recv":1797451448670,"amount":"0.0529","price":"44077","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797451448426","walletId":"0x045D6a706f8de7cB2695C4D7a44d4D3D7e0c2d15"}
+{"recv":1797453280036,"amount":"0.1001","price":"44144","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797453279742","walletId":"0x894b5854f1f566b50B5F890b2A07FE01F8cd2f62"}
