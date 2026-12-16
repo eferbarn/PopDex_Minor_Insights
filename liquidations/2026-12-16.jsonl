@@ -22,3 +22,4 @@
 {"recv":1797393762977,"amount":"0.0051","price":"45313","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797393762777","walletId":"0x0873eA83e7C872fDfED01Fe487264922BEAE5826"}
 {"recv":1797398254683,"amount":"4.6","price":"639.46","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1797398254515","walletId":"0x14A8ED5182c4c50f95ACfeE85f0534363fA55608"}
 {"recv":1797399994859,"amount":"0.1102","price":"44664","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797399994670","walletId":"0xA9275e5303A03Bf3260Bfa05626f1E90da50CaB2"}
+{"recv":1797401723297,"amount":"0.003","price":"44500","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797401723118","walletId":"0x5C0228765ee97596119787785B248C250d13697E"}
