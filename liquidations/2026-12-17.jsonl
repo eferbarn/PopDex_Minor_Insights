@@ -45,3 +45,4 @@
 {"recv":1797500063787,"amount":"7.6","price":"140.7","remainAmount":"0","side":"Buy","symbol":"ANTUSDT","symbolId":"21147","ts":"1797500063590","walletId":"0xE1C20656147528A1F4105d8958CfDc62D648f589"}
 {"recv":1797500233867,"amount":"342991","price":"0.00367","remainAmount":"0","side":"Sell","symbol":"kPEPEUSDT","symbolId":"20007","ts":"1797500233679","walletId":"0x0FE3fe10A45dDDA3f7583f7eD47b231544c421b5"}
 {"recv":1797500462559,"amount":"3.44","price":"26.809","remainAmount":"0","side":"Buy","symbol":"VVVUSDT","symbolId":"20034","ts":"1797500461867","walletId":"0x64a3620580A7A446D36ca594786C7A6f2c8B0Fb5"}
+{"recv":1797501783008,"amount":"138921","price":"0.003665","remainAmount":"0","side":"Sell","symbol":"kPEPEUSDT","symbolId":"20007","ts":"1797501782805","walletId":"0xeb4B27E8164311A66bB23b6Aa1FC5D7c00534C87"}
