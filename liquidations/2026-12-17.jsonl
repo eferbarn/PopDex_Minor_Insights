@@ -172,3 +172,4 @@
 {"recv":1797541863438,"amount":"4.896","price":"795.36","remainAmount":"0","side":"Sell","symbol":"MUUSDT","symbolId":"21103","ts":"1797541863197","walletId":"0x6cabC95818775915d731B201B0A7AdbD55663D44"}
 {"recv":1797541864865,"amount":"13.24","price":"90.72","remainAmount":"0","side":"Sell","symbol":"SNDKUSDT","symbolId":"21102","ts":"1797541864640","walletId":"0x734Bb020238D7F9443d735a79AC5Ef9641a97c49"}
 {"recv":1797541865519,"amount":"725","price":"2.291","remainAmount":"0","side":"Sell","symbol":"NEARUSDT","symbolId":"20020","ts":"1797541865300","walletId":"0xE450861a4E0FA95E3D5280c581C9Ab3c9F934CAD"}
+{"recv":1797543704949,"amount":"11.764","price":"783.92","remainAmount":"0","side":"Sell","symbol":"MUUSDT","symbolId":"21103","ts":"1797543704750","walletId":"0xFfe815D7148bc8107D747Bc6D5885cD596eb43B7"}
