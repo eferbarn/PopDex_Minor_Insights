@@ -393,3 +393,13 @@
 {"s":"BTCUSDT","usd":43346.6,"block":"120387086","createdAt":"1797503423979","execId":"1034117202514543367","price":"45628","side":"Buy","size":"0.95"}
 {"s":"ETHUSDT","usd":33118.22,"block":"120387100","createdAt":"1797503425557","execId":"1034117322773628066","price":"1421.2","side":"Buy","size":"23.303"}
 {"s":"ETHUSDT","usd":40811.18,"block":"120387100","createdAt":"1797503425557","execId":"1034117322773628064","price":"1421.2","side":"Buy","size":"28.716"}
+{"s":"ETHUSDT","usd":29952.75,"block":"120387743","createdAt":"1797503496019","execId":"1034122846101569787","price":"1420.1","side":"Sell","size":"21.092"}
+{"s":"BTCUSDT","usd":60279.26,"block":"120388126","createdAt":"1797503537918","execId":"1034126136046518977","price":"45566","side":"Sell","size":"1.3229"}
+{"s":"ETHUSDT","usd":32884.32,"block":"120389539","createdAt":"1797503691496","execId":"1034138273624096871","price":"1425.6","side":"Buy","size":"23.067"}
+{"s":"ETHUSDT","usd":26844.05,"block":"120389539","createdAt":"1797503691496","execId":"1034138273624096869","price":"1425.6","side":"Buy","size":"18.83"}
+{"s":"ETHUSDT","usd":33890.79,"block":"120389539","createdAt":"1797503691496","execId":"1034138273624096867","price":"1425.6","side":"Buy","size":"23.773"}
+{"s":"ETHUSDT","usd":36465.8,"block":"120389819","createdAt":"1797503721946","execId":"1034140678805782675","price":"1423","side":"Sell","size":"25.626"}
+{"s":"BTCUSDT","usd":29698.54,"block":"120390188","createdAt":"1797503762107","execId":"1034143848491647303","price":"45515","side":"Sell","size":"0.6525"}
+{"s":"BTCUSDT","usd":65734.21,"block":"120390188","createdAt":"1797503762107","execId":"1034143848491647301","price":"45516","side":"Sell","size":"1.4442"}
+{"s":"BTCUSDT","usd":80856.4,"block":"120390188","createdAt":"1797503762107","execId":"1034143848491647299","price":"45517","side":"Sell","size":"1.7764"}
+{"s":"BTCUSDT","usd":63104.77,"block":"120390188","createdAt":"1797503762107","execId":"1034143848491647297","price":"45517","side":"Sell","size":"1.3864"}
