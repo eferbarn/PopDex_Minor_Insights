@@ -29,3 +29,4 @@
 {"recv":1797485798901,"amount":"59117","price":"0.03953","remainAmount":"0","side":"Buy","symbol":"STRKUSDT","symbolId":"20036","ts":"1797485798727","walletId":"0xAAd6624f5494066C96d1d0707106F1ad58fC1B63"}
 {"recv":1797488717474,"amount":"119.36","price":"672.61","remainAmount":"29.49","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1797488717290","walletId":"0xf05A9353cdf171CD218C013d898f1156C0BF44B2"}
 {"recv":1797489485006,"amount":"0.23","price":"94.08","remainAmount":"0","side":"Buy","symbol":"AAVEUSDT","symbolId":"20009","ts":"1797489484832","walletId":"0x070Cba96Dc87a4Bae66Cd29F704623B93369E953"}
+{"recv":1797489927650,"amount":"1.56","price":"56.146","remainAmount":"0","side":"Buy","symbol":"SOLUSDT","symbolId":"20002","ts":"1797489927449","walletId":"0x2175399F9250B62c49fc498891c66Eae91E8d631"}
