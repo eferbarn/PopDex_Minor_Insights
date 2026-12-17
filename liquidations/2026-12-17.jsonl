@@ -137,3 +137,5 @@
 {"recv":1797523153232,"amount":"120","price":"0.24138","remainAmount":"0","side":"Buy","symbol":"WLDUSDT","symbolId":"20011","ts":"1797523153030","walletId":"0xfB162eF597F6Fdd6b51dC6eEAF47D83182024217"}
 {"recv":1797523153232,"amount":"120","price":"0.24138","remainAmount":"0","side":"Sell","symbol":"WLDUSDT","symbolId":"20011","ts":"1797523153030","walletId":"0xfFfFFffFffffFFffFffFFFFFFfFFFfFfFFfFfFfD"}
 {"recv":1797524779462,"amount":"0.0034","price":"45827","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797524779263","walletId":"0x064C28d2704c7eF61731B95d1B1e367Fbf2a9167"}
+{"recv":1797525681610,"amount":"0.0421","price":"45890","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797525681402","walletId":"0x045D6a706f8de7cB2695C4D7a44d4D3D7e0c2d15"}
+{"recv":1797525756820,"amount":"9.721","price":"1478.9","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1797525756623","walletId":"0x1E1B7456cE2f19a0fb93FE08c6f708d354cEf1Ea"}
