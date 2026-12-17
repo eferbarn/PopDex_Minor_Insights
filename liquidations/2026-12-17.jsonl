@@ -34,3 +34,4 @@
 {"recv":1797490559074,"amount":"224254","price":"0.003735","remainAmount":"0","side":"Sell","symbol":"kPEPEUSDT","symbolId":"20007","ts":"1797490558901","walletId":"0x0FE3fe10A45dDDA3f7583f7eD47b231544c421b5"}
 {"recv":1797491234999,"amount":"64","price":"0.5538","remainAmount":"0","side":"Buy","symbol":"SUIUSDT","symbolId":"20014","ts":"1797491234822","walletId":"0x82819766D9A48e05311F7B9c36Ebb3E482eEb725"}
 {"recv":1797491261989,"amount":"170.9","price":"0.8648","remainAmount":"0","side":"Buy","symbol":"TRUMPUSDT","symbolId":"20012","ts":"1797491261813","walletId":"0xdb656aE889306821Fcd8B0256B4F66BCeD538d43"}
+{"recv":1797496227169,"amount":"485","price":"0.11094","remainAmount":"0","side":"Buy","symbol":"ENAUSDT","symbolId":"20017","ts":"1797496227004","walletId":"0x606C5B9209009Be3FBFD2833ab21f80089D94886"}
