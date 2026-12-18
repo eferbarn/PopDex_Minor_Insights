@@ -711,3 +711,13 @@
 {"s":"ETHUSDT","usd":39984.77,"block":"121439485","createdAt":"1797618121636","execId":"1043157241089229004","price":"1503.3","side":"Sell","size":"26.598"}
 {"s":"ETHUSDT","usd":26892.53,"block":"121439485","createdAt":"1797618121636","execId":"1043157241089229002","price":"1503.3","side":"Sell","size":"17.889"}
 {"s":"ETHUSDT","usd":80552.83,"block":"121439485","createdAt":"1797618121636","execId":"1043157241089228996","price":"1503.3","side":"Sell","size":"53.584"}
+{"s":"ETHUSDT","usd":29977.48,"block":"121449370","createdAt":"1797619200776","execId":"1043242152592671975","price":"1500.9","side":"Sell","size":"19.973"}
+{"s":"BTCUSDT","usd":30104.9,"block":"121450104","createdAt":"1797619280830","execId":"1043248457604661601","price":"45773","side":"Sell","size":"0.6577"}
+{"s":"BTCUSDT","usd":70807.8,"block":"121450104","createdAt":"1797619280830","execId":"1043248457604661599","price":"45774","side":"Sell","size":"1.5469"}
+{"s":"BTCUSDT","usd":55604.76,"block":"121450389","createdAt":"1797619311895","execId":"1043250905736020657","price":"45769","side":"Sell","size":"1.2149"}
+{"s":"BTCUSDT","usd":76205.38,"block":"121450389","createdAt":"1797619311895","execId":"1043250905736020655","price":"45769","side":"Sell","size":"1.665"}
+{"s":"BTCUSDT","usd":61788.15,"block":"121450389","createdAt":"1797619311895","execId":"1043250905736020653","price":"45769","side":"Sell","size":"1.35"}
+{"s":"BTCUSDT","usd":71399.64,"block":"121450389","createdAt":"1797619311895","execId":"1043250905736020651","price":"45769","side":"Sell","size":"1.56"}
+{"s":"BTCUSDT","usd":28575.7,"block":"121451722","createdAt":"1797619457125","execId":"1043262356118831273","price":"45890","side":"Buy","size":"0.6227"}
+{"s":"BTCUSDT","usd":28704.19,"block":"121451722","createdAt":"1797619457125","execId":"1043262356118831268","price":"45890","side":"Buy","size":"0.6255"}
+{"s":"BTCUSDT","usd":71555.64,"block":"121453562","createdAt":"1797619657675","execId":"1043278161598480656","price":"45869","side":"Buy","size":"1.56"}
