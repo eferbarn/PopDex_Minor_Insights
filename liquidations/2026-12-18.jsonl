@@ -151,3 +151,4 @@
 {"recv":1797611252043,"amount":"0.0019","price":"45813","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797611251840","walletId":"0x43eA305524aefB6C821e2cD0172A5f2259DEa467"}
 {"recv":1797611273150,"amount":"0.1094","price":"45834","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797611272949","walletId":"0x9E34d0Da5ee8B1C6180fbAf6f837f9473600dA4f"}
 {"recv":1797611300330,"amount":"0.009","price":"45937","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797611300130","walletId":"0x813963586a9AEea986bafC42DD723773ebc2E81D"}
+{"recv":1797611548108,"amount":"6341","price":"0.00888","remainAmount":"0","side":"Buy","symbol":"MONUSDT","symbolId":"20040","ts":"1797611547863","walletId":"0xb165060826B54d7171Ead2dc3e91818D7577Bb98"}
