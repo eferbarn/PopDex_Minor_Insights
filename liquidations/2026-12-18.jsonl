@@ -144,3 +144,10 @@
 {"recv":1797609531227,"amount":"41.23","price":"1501.5","remainAmount":"0","side":"Buy","symbol":"ETHUSDT","symbolId":"20001","ts":"1797609531021","walletId":"0x7AE73c81e0976314b2B63Edd51139eF90398bd9D"}
 {"recv":1797609577269,"amount":"0.0661","price":"45502","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797609577068","walletId":"0xB0205e588Ae8e5d2DD83Dc1283062e9A1Dbd8cA4"}
 {"recv":1797609678434,"amount":"0.1","price":"290.41","remainAmount":"0","side":"Buy","symbol":"GOOGLUSDT","symbolId":"21124","ts":"1797609678242","walletId":"0xDd7Da8783ec2eCB428e99393B10541c95a5Ad07F"}
+{"recv":1797611042846,"amount":"2919","price":"0.11599","remainAmount":"0","side":"Buy","symbol":"ENAUSDT","symbolId":"20017","ts":"1797611042649","walletId":"0xE58e4665caE8c3849CC7CD9774Fa1A025FaCf6ec"}
+{"recv":1797611106765,"amount":"5.48","price":"674.44","remainAmount":"29.29","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1797611106566","walletId":"0xb5362A2Ee1dF3585ddfFa39DDE0a42b728aE0368"}
+{"recv":1797611106765,"amount":"29.29","price":"674.76","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1797611106566","walletId":"0xb5362A2Ee1dF3585ddfFa39DDE0a42b728aE0368"}
+{"recv":1797611252043,"amount":"0.0108","price":"45779","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797611251840","walletId":"0x8EaF01daA4d09F711F4cFc18d23680E5bbbB3449"}
+{"recv":1797611252043,"amount":"0.0019","price":"45813","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797611251840","walletId":"0x43eA305524aefB6C821e2cD0172A5f2259DEa467"}
+{"recv":1797611273150,"amount":"0.1094","price":"45834","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797611272949","walletId":"0x9E34d0Da5ee8B1C6180fbAf6f837f9473600dA4f"}
+{"recv":1797611300330,"amount":"0.009","price":"45937","remainAmount":"0","side":"Buy","symbol":"BTCUSDT","symbolId":"20000","ts":"1797611300130","walletId":"0x813963586a9AEea986bafC42DD723773ebc2E81D"}
