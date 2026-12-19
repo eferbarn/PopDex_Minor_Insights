@@ -77,3 +77,5 @@
 {"recv":1797671752769,"amount":"725","price":"0.04966","remainAmount":"0","side":"Sell","symbol":"DOGEUSDT","symbolId":"20004","ts":"1797671752602","walletId":"0x9e55B64b388e470F55d75f5DABd1338ed4f8Bc7A"}
 {"recv":1797674660752,"amount":"7477","price":"0.00425","remainAmount":"0","side":"Buy","symbol":"kPEPEUSDT","symbolId":"20007","ts":"1797674660574","walletId":"0xb165060826B54d7171Ead2dc3e91818D7577Bb98"}
 {"recv":1797681214318,"amount":"20818","price":"0.004133","remainAmount":"0","side":"Sell","symbol":"kPEPEUSDT","symbolId":"20007","ts":"1797681214136","walletId":"0x9e55B64b388e470F55d75f5DABd1338ed4f8Bc7A"}
+{"recv":1797683080458,"amount":"5317","price":"0.04936","remainAmount":"0","side":"Sell","symbol":"DOGEUSDT","symbolId":"20004","ts":"1797683080290","walletId":"0xCa8f824ede41DeeAf3C8237A7FAb53C4596a0919"}
+{"recv":1797683118147,"amount":"1416","price":"0.13307","remainAmount":"0","side":"Sell","symbol":"ADAUSDT","symbolId":"20013","ts":"1797683117968","walletId":"0x5298E31a63104F07b8f78B9A1Bb92915b19b5c28"}
