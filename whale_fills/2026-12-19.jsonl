@@ -238,3 +238,13 @@
 {"s":"ETHUSDT","usd":42749.87,"block":"121700554","createdAt":"1797646578738","execId":"1045399806723227859","price":"1565.7","side":"Sell","size":"27.304"}
 {"s":"ETHUSDT","usd":34642.68,"block":"121700554","createdAt":"1797646578738","execId":"1045399806723227857","price":"1565.7","side":"Sell","size":"22.126"}
 {"s":"BTCUSDT","usd":67543.2,"block":"121716054","createdAt":"1797648265255","execId":"1045532950709404055","price":"46905","side":"Buy","size":"1.44"}
+{"s":"ETHUSDT","usd":43509.54,"block":"121717270","createdAt":"1797648397611","execId":"1045543396069867573","price":"1566.5","side":"Sell","size":"27.775"}
+{"s":"ETHUSDT","usd":27653.42,"block":"121717270","createdAt":"1797648397611","execId":"1045543396069867571","price":"1566.5","side":"Sell","size":"17.653"}
+{"s":"SOLUSDT","usd":38581.51,"block":"121717793","createdAt":"1797648454537","execId":"1045547888605659224","price":"59.379","side":"Sell","size":"649.75"}
+{"s":"BTCUSDT","usd":65393.42,"block":"121718455","createdAt":"1797648526427","execId":"1045553575142360712","price":"46877","side":"Sell","size":"1.395"}
+{"s":"BTCUSDT","usd":68909.19,"block":"121718455","createdAt":"1797648526427","execId":"1045553575142360710","price":"46877","side":"Sell","size":"1.47"}
+{"s":"BTCUSDT","usd":68206.04,"block":"121718455","createdAt":"1797648526427","execId":"1045553575142360708","price":"46877","side":"Sell","size":"1.455"}
+{"s":"BTCUSDT","usd":55549.25,"block":"121718455","createdAt":"1797648526427","execId":"1045553575142360706","price":"46877","side":"Sell","size":"1.185"}
+{"s":"BTCUSDT","usd":48452.07,"block":"121718455","createdAt":"1797648526427","execId":"1045553575142360704","price":"46877","side":"Sell","size":"1.0336"}
+{"s":"ETHUSDT","usd":77528.6,"block":"121720552","createdAt":"1797648754736","execId":"1045571588235198612","price":"1550.2","side":"Sell","size":"50.012"}
+{"s":"SOLUSDT","usd":34054.53,"block":"121720662","createdAt":"1797648766730","execId":"1045572533128003832","price":"59.283","side":"Sell","size":"574.44"}
