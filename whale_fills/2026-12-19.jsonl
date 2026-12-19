@@ -637,3 +637,13 @@
 {"s":"BTCUSDT","usd":61152.3,"block":"122294447","createdAt":"1797711136083","execId":"1050501308747874337","price":"46860","side":"Sell","size":"1.305"}
 {"s":"BTCUSDT","usd":61462.18,"block":"122306288","createdAt":"1797712422620","execId":"1050603022163378294","price":"47011","side":"Sell","size":"1.3074"}
 {"s":"BTCUSDT","usd":82504.3,"block":"122306288","createdAt":"1797712422620","execId":"1050603022163378292","price":"47011","side":"Sell","size":"1.755"}
+{"s":"BTCUSDT","usd":43644.26,"block":"122311071","createdAt":"1797712942304","execId":"1050644107820531833","price":"46995","side":"Sell","size":"0.9287"}
+{"s":"SOLUSDT","usd":35087.61,"block":"122311362","createdAt":"1797712973871","execId":"1050646607491498107","price":"59.854","side":"Sell","size":"586.22"}
+{"s":"ETHUSDT","usd":29505.6,"block":"122311486","createdAt":"1797712987344","execId":"1050647672643387499","price":"1548.2","side":"Sell","size":"19.058"}
+{"s":"ETHUSDT","usd":28788.78,"block":"122311486","createdAt":"1797712987344","execId":"1050647672643387497","price":"1548.2","side":"Sell","size":"18.595"}
+{"s":"ETHUSDT","usd":36805.36,"block":"122311486","createdAt":"1797712987344","execId":"1050647672643387495","price":"1548.2","side":"Sell","size":"23.773"}
+{"s":"BTCUSDT","usd":52868.25,"block":"122311580","createdAt":"1797712997551","execId":"1050648480097239150","price":"46994","side":"Sell","size":"1.125"}
+{"s":"SOLUSDT","usd":25078.43,"block":"122311739","createdAt":"1797713014823","execId":"1050649845896839320","price":"59.739","side":"Sell","size":"419.8"}
+{"s":"ETHUSDT","usd":26155.29,"block":"122311853","createdAt":"1797713027187","execId":"1050650825149382764","price":"1548.2","side":"Sell","size":"16.894"}
+{"s":"ETHUSDT","usd":30612.99,"block":"122311853","createdAt":"1797713027187","execId":"1050650825149382760","price":"1548.3","side":"Sell","size":"19.772"}
+{"s":"ETHUSDT","usd":36080.03,"block":"122311853","createdAt":"1797713027187","execId":"1050650825149382754","price":"1548.3","side":"Sell","size":"23.303"}
