@@ -68,3 +68,5 @@
 {"recv":1797772198587,"amount":"0.051","price":"461.1","remainAmount":"0","side":"Buy","symbol":"BNBUSDT","symbolId":"20016","ts":"1797772198383","walletId":"0xb2E14238fEeB51ee47b32F0aF19C26607302cAE8"}
 {"recv":1797772318438,"amount":"1.63","price":"31.933","remainAmount":"0","side":"Buy","symbol":"VVVUSDT","symbolId":"20034","ts":"1797772318246","walletId":"0x606C5B9209009Be3FBFD2833ab21f80089D94886"}
 {"recv":1797772473786,"amount":"0.48","price":"32.003","remainAmount":"0","side":"Buy","symbol":"VVVUSDT","symbolId":"20034","ts":"1797772473590","walletId":"0xbc9Af711aC870ec124F063e4490329a62353B6d6"}
+{"recv":1797774522607,"amount":"102.82","price":"32.581","remainAmount":"0","side":"Buy","symbol":"VVVUSDT","symbolId":"20034","ts":"1797774522408","walletId":"0xc62Cc7E227e965Aff8638D835d319227EfB0E130"}
+{"recv":1797774632159,"amount":"0.09","price":"706.73","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1797774631985","walletId":"0xAFC21761f5e214fEc89dAdA1947954ff446280b3"}
