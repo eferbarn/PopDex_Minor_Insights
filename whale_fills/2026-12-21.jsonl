@@ -276,3 +276,13 @@
 {"s":"ETHUSDT","usd":32428.08,"block":"123493742","createdAt":"1797841690174","execId":"1060803174354387181","price":"1501.3","side":"Sell","size":"21.6"}
 {"s":"BTCUSDT","usd":27794.97,"block":"123494561","createdAt":"1797841779397","execId":"1060810209510818009","price":"45573","side":"Buy","size":"0.6099"}
 {"s":"BTCUSDT","usd":43701.63,"block":"123495009","createdAt":"1797841828318","execId":"1060814057801515240","price":"45551","side":"Buy","size":"0.9594"}
+{"s":"ETHUSDT","usd":25692.38,"block":"123497455","createdAt":"1797842094617","execId":"1060835068781527166","price":"1508.3","side":"Buy","size":"17.034"}
+{"s":"ETHUSDT","usd":48868.92,"block":"123497455","createdAt":"1797842094617","execId":"1060835068781527162","price":"1508.3","side":"Buy","size":"32.4"}
+{"s":"BTCUSDT","usd":77261.49,"block":"123497990","createdAt":"1797842152811","execId":"1060839664396534024","price":"45582","side":"Buy","size":"1.695"}
+{"s":"BTCUSDT","usd":82047.6,"block":"123497990","createdAt":"1797842152811","execId":"1060839664396534022","price":"45582","side":"Buy","size":"1.8"}
+{"s":"BTCUSDT","usd":48734.7,"block":"123498307","createdAt":"1797842187389","execId":"1060842387405799586","price":"45572","side":"Sell","size":"1.0694"}
+{"s":"SOLUSDT","usd":27721.22,"block":"123498372","createdAt":"1797842194440","execId":"1060842945751548051","price":"58.331","side":"Sell","size":"475.24"}
+{"s":"SOLUSDT","usd":32738.01,"block":"123498372","createdAt":"1797842194440","execId":"1060842945751548041","price":"58.343","side":"Sell","size":"561.13"}
+{"s":"ETHUSDT","usd":45030.97,"block":"123498444","createdAt":"1797842202256","execId":"1060843564226838661","price":"1505.7","side":"Sell","size":"29.907"}
+{"s":"ETHUSDT","usd":34189.93,"block":"123498444","createdAt":"1797842202256","execId":"1060843564226838659","price":"1505.7","side":"Sell","size":"22.707"}
+{"s":"BTCUSDT","usd":61943.91,"block":"123500534","createdAt":"1797842430066","execId":"1060861517190137086","price":"45604","side":"Sell","size":"1.3583"}
