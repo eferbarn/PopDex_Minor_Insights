@@ -79,3 +79,4 @@
 {"recv":1797860409809,"amount":"97","price":"0.1661","remainAmount":"0","side":"Sell","symbol":"ONDOUSDT","symbolId":"20018","ts":"1797860409636","walletId":"0x7F79397d776ac78Df9D9D67f387EaC4d214f6166"}
 {"recv":1797860715991,"amount":"0.94","price":"57.32","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1797860715818","walletId":"0x0cAEF6FA9E7B310912f84Df7761b6A7E81383a68"}
 {"recv":1797860734025,"amount":"11.92","price":"57.27","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1797860733852","walletId":"0x2844Db63D47880A818872017dc581011099D1726"}
+{"recv":1797860877283,"amount":"0.99","price":"42.71","remainAmount":"0","side":"Sell","symbol":"SOXLUSDT","symbolId":"21104","ts":"1797860877107","walletId":"0x709CDDC4831D093d760fdbe01e5C3e41d74E6F66"}
