@@ -53,3 +53,4 @@
 {"recv":1797843570419,"amount":"35342","price":"0.12205","remainAmount":"0","side":"Sell","symbol":"ENAUSDT","symbolId":"20017","ts":"1797843570204","walletId":"0xe3b72489968F11c15282514F33DF24634440393f"}
 {"recv":1797843571625,"amount":"17.8","price":"0.7526","remainAmount":"0","side":"Sell","symbol":"XRPUSDT","symbolId":"20003","ts":"1797843571429","walletId":"0xA197624bbc10f10e2934F038893D55E247e48a3C"}
 {"recv":1797843716143,"amount":"650.4","price":"155.48","remainAmount":"0","side":"Buy","symbol":"ANTUSDT","symbolId":"21147","ts":"1797843715953","walletId":"0xf58aCdC969b08639Ef752D4e3056d046BB869e8b"}
+{"recv":1797846707722,"amount":"371","price":"0.1754","remainAmount":"0","side":"Sell","symbol":"ONDOUSDT","symbolId":"20018","ts":"1797846707548","walletId":"0x7F79397d776ac78Df9D9D67f387EaC4d214f6166"}
