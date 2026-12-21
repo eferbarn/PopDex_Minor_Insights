@@ -545,3 +545,13 @@
 {"s":"BTCUSDT","usd":54422.82,"block":"123704982","createdAt":"1797864753093","execId":"1062617712137601663","price":"44870","side":"Buy","size":"1.2129"}
 {"s":"BTCUSDT","usd":30642.09,"block":"123706672","createdAt":"1797864939415","execId":"1062632229127062468","price":"44910","side":"Sell","size":"0.6823"}
 {"s":"BTCUSDT","usd":42226.23,"block":"123707017","createdAt":"1797864977561","execId":"1062635192654496088","price":"44955","side":"Buy","size":"0.9393"}
+{"s":"ETHUSDT","usd":28983.17,"block":"123707714","createdAt":"1797865054439","execId":"1062641179838906936","price":"1477","side":"Sell","size":"19.623"}
+{"s":"BTCUSDT","usd":27215.47,"block":"123709825","createdAt":"1797865287659","execId":"1062659313190830528","price":"45111","side":"Sell","size":"0.6033"}
+{"s":"ETHUSDT","usd":29996.19,"block":"123712029","createdAt":"1797865530592","execId":"1062678245406672368","price":"1478.3","side":"Buy","size":"20.291"}
+{"s":"BTCUSDT","usd":67890.33,"block":"123712029","createdAt":"1797865530592","execId":"1062678245406672259","price":"45047","side":"Buy","size":"1.5071"}
+{"s":"BTCUSDT","usd":34991.73,"block":"123712029","createdAt":"1797865530592","execId":"1062678245406672257","price":"45046","side":"Buy","size":"0.7768"}
+{"s":"ETHUSDT","usd":29988.79,"block":"123712030","createdAt":"1797865530710","execId":"1062678253996606547","price":"1478.3","side":"Buy","size":"20.286"}
+{"s":"ETHUSDT","usd":29993.23,"block":"123712030","createdAt":"1797865530710","execId":"1062678253996606408","price":"1478.3","side":"Buy","size":"20.289"}
+{"s":"BTCUSDT","usd":46922.39,"block":"123712030","createdAt":"1797865530710","execId":"1062678253996606574","price":"45083","side":"Buy","size":"1.0408"}
+{"s":"BTCUSDT","usd":75201.28,"block":"123712030","createdAt":"1797865530710","execId":"1062678253996606572","price":"45082","side":"Buy","size":"1.6681"}
+{"s":"BTCUSDT","usd":37054.51,"block":"123712378","createdAt":"1797865569137","execId":"1062681243293843997","price":"45216","side":"Buy","size":"0.8195"}
