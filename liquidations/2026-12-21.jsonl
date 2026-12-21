@@ -127,3 +127,9 @@
 {"recv":1797866753015,"amount":"1.87","price":"627.69","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1797866752818","walletId":"0x9d7AC28dF411aD0f3f7830D376D85EDF7Ce595e7"}
 {"recv":1797866753015,"amount":"1.87","price":"627.69","remainAmount":"0","side":"Buy","symbol":"ZECUSDT","symbolId":"20005","ts":"1797866752818","walletId":"0xfFfFFffFffffFFffFffFFFFFFfFFFfFfFFfFfFfD"}
 {"recv":1797866900771,"amount":"3409","price":"0.13803","remainAmount":"0","side":"Sell","symbol":"PONSUSDT","symbolId":"20028","ts":"1797866900563","walletId":"0xd0306519c473866CD88B0Ba3438765f026fAcE0F"}
+{"recv":1797867441704,"amount":"208","price":"0.1198","remainAmount":"1278","side":"Sell","symbol":"ENAUSDT","symbolId":"20017","ts":"1797867441502","walletId":"0xE58e4665caE8c3849CC7CD9774Fa1A025FaCf6ec"}
+{"recv":1797867441704,"amount":"1278","price":"0.11977","remainAmount":"0","side":"Sell","symbol":"ENAUSDT","symbolId":"20017","ts":"1797867441502","walletId":"0xE58e4665caE8c3849CC7CD9774Fa1A025FaCf6ec"}
+{"recv":1797867441704,"amount":"13093","price":"0.12016","remainAmount":"0","side":"Sell","symbol":"ENAUSDT","symbolId":"20017","ts":"1797867441502","walletId":"0x2C47D2e0491E098E4a08daD9c28c00F433401ff7"}
+{"recv":1797867441704,"amount":"13093","price":"0.12016","remainAmount":"0","side":"Buy","symbol":"ENAUSDT","symbolId":"20017","ts":"1797867441502","walletId":"0xfFfFFffFffffFFffFffFFFFFFfFFFfFfFFfFfFfD"}
+{"recv":1797867441704,"amount":"1278","price":"0.11977","remainAmount":"0","side":"Buy","symbol":"ENAUSDT","symbolId":"20017","ts":"1797867441502","walletId":"0xfFfFFffFffffFFffFffFFFFFFfFFFfFfFFfFfFfD"}
+{"recv":1797867457950,"amount":"0.04","price":"614.53","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1797867457754","walletId":"0x600dc6c916425033138980BDE5Ed4a32020C9C8a"}
