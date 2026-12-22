@@ -17,3 +17,6 @@
 {"recv":1797913684141,"amount":"0.36","price":"86.68","remainAmount":"0","side":"Sell","symbol":"SNDKUSDT","symbolId":"21102","ts":"1797913683966","walletId":"0x882d392c96d0946352C55384868396344a7Edf3a"}
 {"recv":1797913731974,"amount":"65.197","price":"1496.2","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1797913731809","walletId":"0x5E205Bd2203280482A21e7AD28227F8c6D621543"}
 {"recv":1797913754644,"amount":"5.54","price":"606.76","remainAmount":"0","side":"Sell","symbol":"ZECUSDT","symbolId":"20005","ts":"1797913754465","walletId":"0x3CDa0Ce4C19466Eaf3E48F69985EAfeb9E5A5641"}
+{"recv":1797914150409,"amount":"4373","price":"0.1597","remainAmount":"0","side":"Buy","symbol":"ONDOUSDT","symbolId":"20018","ts":"1797914150240","walletId":"0x4ea0B1c1764605d032b629AA4B6e2a2310dD7dF1"}
+{"recv":1797914202807,"amount":"66.171","price":"1490.4","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1797914202618","walletId":"0xBa89cD54C85Ca996a92A41dDab77f71890b581f4"}
+{"recv":1797914313327,"amount":"433.71","price":"57.659","remainAmount":"0","side":"Sell","symbol":"SOLUSDT","symbolId":"20002","ts":"1797914313130","walletId":"0xf89D1805F58950e6acd38C824026fe8f78645bCe"}
