@@ -73,3 +73,5 @@
 {"recv":1797943565201,"amount":"0.0094","price":"45042","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797943564988","walletId":"0x1C1a432B2a5F161215c79bEc8036E45b6DA0c8f1"}
 {"recv":1797944091776,"amount":"2.0152","price":"45019","remainAmount":"0","side":"Sell","symbol":"BTCUSDT","symbolId":"20000","ts":"1797944091565","walletId":"0x46E910Af4C3B83E49b1EfD7A49Eeaa2299C73aA7"}
 {"recv":1797944310579,"amount":"0.86","price":"139.07","remainAmount":"0","side":"Sell","symbol":"ANTUSDT","symbolId":"21147","ts":"1797944310403","walletId":"0x9B3B5839B9d5d3272BB441C62804b83840B0393A"}
+{"recv":1797944419694,"amount":"1.129","price":"3470.5","remainAmount":"0","side":"Sell","symbol":"XAUUSDT","symbolId":"21003","ts":"1797944419483","walletId":"0xb6EB092D95137dFa294AfD360d15FFE1d0F039D8"}
+{"recv":1797944482146,"amount":"21.384","price":"1455.9","remainAmount":"0","side":"Sell","symbol":"ETHUSDT","symbolId":"20001","ts":"1797944481929","walletId":"0x5E205Bd2203280482A21e7AD28227F8c6D621543"}
