@@ -237,3 +237,13 @@
 {"s":"BTCUSDT","usd":55912.82,"block":"124224773","createdAt":"1797921494300","execId":"1067082682829111705","price":"44784","side":"Sell","size":"1.2485"}
 {"s":"BTCUSDT","usd":30599.36,"block":"124227200","createdAt":"1797921759385","execId":"1067103530600366547","price":"44625","side":"Sell","size":"0.6857"}
 {"s":"BTCUSDT","usd":34000.62,"block":"124227271","createdAt":"1797921767147","execId":"1067104140485722667","price":"44673","side":"Sell","size":"0.7611"}
+{"s":"BTCUSDT","usd":100840.21,"block":"124234393","createdAt":"1797922543563","execId":"1067165317999887641","price":"44790","side":"Buy","size":"2.2514"}
+{"s":"BTCUSDT","usd":68225.38,"block":"124234393","createdAt":"1797922543563","execId":"1067165317999887639","price":"44782","side":"Buy","size":"1.5235"}
+{"s":"BTCUSDT","usd":64483.2,"block":"124234393","createdAt":"1797922543563","execId":"1067165317999887637","price":"44780","side":"Buy","size":"1.44"}
+{"s":"BTCUSDT","usd":63138.39,"block":"124234393","createdAt":"1797922543563","execId":"1067165317999887635","price":"44779","side":"Buy","size":"1.41"}
+{"s":"BTCUSDT","usd":69993.84,"block":"124234393","createdAt":"1797922543563","execId":"1067165317999887511","price":"44776","side":"Buy","size":"1.5632"}
+{"s":"BTCUSDT","usd":58991.74,"block":"124234530","createdAt":"1797922558535","execId":"1067166494820927622","price":"44847","side":"Buy","size":"1.3154"}
+{"s":"BTCUSDT","usd":39110.16,"block":"124239213","createdAt":"1797923069949","execId":"1067206721484621383","price":"44728","side":"Sell","size":"0.8744"}
+{"s":"ETHUSDT","usd":30011.84,"block":"124239213","createdAt":"1797923069949","execId":"1067206721484621513","price":"1447.4","side":"Sell","size":"20.735"}
+{"s":"ETHUSDT","usd":30007.5,"block":"124239213","createdAt":"1797923069949","execId":"1067206721484621449","price":"1447.4","side":"Sell","size":"20.732"}
+{"s":"ETHUSDT","usd":30003.15,"block":"124239213","createdAt":"1797923069949","execId":"1067206721484621376","price":"1447.4","side":"Sell","size":"20.729"}
