@@ -115,3 +115,13 @@
 {"s":"BTCUSDT","usd":30114.43,"block":"124116108","createdAt":"1797909638950","execId":"1066149257586674151","price":"45552","side":"Buy","size":"0.6611"}
 {"s":"BTCUSDT","usd":30114.43,"block":"124116108","createdAt":"1797909638950","execId":"1066149257586674148","price":"45552","side":"Buy","size":"0.6611"}
 {"s":"SOLUSDT","usd":26439.34,"block":"124117083","createdAt":"1797909745163","execId":"1066157632772899074","price":"58.037","side":"Buy","size":"455.56"}
+{"s":"BTCUSDT","usd":41003.58,"block":"124118887","createdAt":"1797909941956","execId":"1066173129014903169","price":"45595","side":"Sell","size":"0.8993"}
+{"s":"BTCUSDT","usd":28699.38,"block":"124119191","createdAt":"1797909975211","execId":"1066175740355019041","price":"45627","side":"Sell","size":"0.629"}
+{"s":"BTCUSDT","usd":76318.02,"block":"124121535","createdAt":"1797910230907","execId":"1066195875161702674","price":"45683","side":"Sell","size":"1.6706"}
+{"s":"BTCUSDT","usd":76063.86,"block":"124121535","createdAt":"1797910230907","execId":"1066195875161702670","price":"45684","side":"Sell","size":"1.665"}
+{"s":"BTCUSDT","usd":37441.19,"block":"124121631","createdAt":"1797910241412","execId":"1066196699795423504","price":"45699","side":"Sell","size":"0.8193"}
+{"s":"BTCUSDT","usd":42378.47,"block":"124121632","createdAt":"1797910241524","execId":"1066196708385358346","price":"45696","side":"Sell","size":"0.9274"}
+{"s":"BTCUSDT","usd":78140.16,"block":"124121632","createdAt":"1797910241524","execId":"1066196708385358342","price":"45696","side":"Sell","size":"1.71"}
+{"s":"BTCUSDT","usd":73342.08,"block":"124121632","createdAt":"1797910241524","execId":"1066196708385358340","price":"45696","side":"Sell","size":"1.605"}
+{"s":"BTCUSDT","usd":65116.8,"block":"124121632","createdAt":"1797910241524","execId":"1066196708385358338","price":"45696","side":"Sell","size":"1.425"}
+{"s":"BTCUSDT","usd":56828.03,"block":"124122878","createdAt":"1797910377417","execId":"1066207411443860345","price":"45645","side":"Sell","size":"1.245"}
