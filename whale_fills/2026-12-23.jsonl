@@ -135,3 +135,13 @@
 {"s":"ETHUSDT","usd":73969.26,"block":"124887981","createdAt":"1797993985301","execId":"1072779596170003164","price":"1523.6","side":"Buy","size":"48.549"}
 {"s":"SOLUSDT","usd":25252.12,"block":"124887981","createdAt":"1797993985301","execId":"1072779596170003188","price":"58.86","side":"Buy","size":"429.02"}
 {"s":"BTCUSDT","usd":98077.83,"block":"124887981","createdAt":"1797993985301","execId":"1072779596170003144","price":"47205","side":"Buy","size":"2.0777"}
+{"s":"ETHUSDT","usd":31969.18,"block":"124888696","createdAt":"1797994063729","execId":"1072785737973235981","price":"1521.4","side":"Buy","size":"21.013"}
+{"s":"BTCUSDT","usd":53491.95,"block":"124889770","createdAt":"1797994181191","execId":"1072794963562987705","price":"47221","side":"Buy","size":"1.1328"}
+{"s":"ETHUSDT","usd":34988.54,"block":"124889855","createdAt":"1797994190481","execId":"1072795693707427925","price":"1522.3","side":"Buy","size":"22.984"}
+{"s":"ETHUSDT","usd":41479.63,"block":"124889855","createdAt":"1797994190481","execId":"1072795693707427919","price":"1522.3","side":"Buy","size":"27.248"}
+{"s":"SOLUSDT","usd":29968.14,"block":"124889942","createdAt":"1797994200019","execId":"1072796441031737511","price":"58.753","side":"Buy","size":"510.07"}
+{"s":"SOLUSDT","usd":26845.48,"block":"124889942","createdAt":"1797994200019","execId":"1072796441031737509","price":"58.73","side":"Buy","size":"457.1"}
+{"s":"ETHUSDT","usd":48852.66,"block":"124890119","createdAt":"1797994219400","execId":"1072797961450160449","price":"1520.8","side":"Buy","size":"32.123"}
+{"s":"ETHUSDT","usd":31585.5,"block":"124890119","createdAt":"1797994219400","execId":"1072797961450160447","price":"1520.8","side":"Buy","size":"20.769"}
+{"s":"SOLUSDT","usd":30052.55,"block":"124890180","createdAt":"1797994226057","execId":"1072798485436170533","price":"58.817","side":"Buy","size":"510.95"}
+{"s":"BTCUSDT","usd":41276.72,"block":"124890246","createdAt":"1797994233289","execId":"1072799052371853452","price":"47168","side":"Buy","size":"0.8751"}
